@@ -4,8 +4,8 @@ import styles from '../styles/layout.module.css';
 import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
 
-const name = 'Your Name (Kimi No Wa)';
-export const siteTitle = 'Next.js Sample Website';
+const name = 'Lore (Atemosta)';
+export const siteTitle = "Lore (Atemosta)";
 
 export default function Layout({ children, home }) {
   return (
