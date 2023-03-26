@@ -3,9 +3,10 @@ import Image from 'next/image';
 import styles from '../styles/layout.module.css';
 import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
+import { SITE_NAME, SITE_TITLE } from '@/pages/config';
 
-const name = 'Lore (Atemosta)';
-export const siteTitle = "Lore (Atemosta)";
+const name = SITE_NAME;
+export const siteTitle = SITE_TITLE;
 
 export default function Layout({ children, home }) {
   return (

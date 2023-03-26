@@ -1,7 +1,16 @@
+// NextJS Imports
 import Head from 'next/head';
+import Link from 'next/link';
+// Config Imports
+import { SITE_TITLE } from './config';
+// Component Imports
+import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
-import utilStyles from '../styles/utils.module.css';
+// Library Imports
 import { getSortedPostsData } from '../lib/posts';
+// Styling Imports
+import utilStyles from '../styles/utils.module.css';
+
 
 export async function getStaticProps() {
   const allPostsData = getSortedPostsData();
@@ -20,7 +29,7 @@ export default function Home({ allPostsData }) {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <h3>[Welcome to <i>Lore</i>, a list of ongoing stories for Atemosta's emerging metaverse.]</h3>
+        <h3>[Welcome to <i>{SITE_TITLE}</i>, the library of ongoing stories for Atemosta's metaverse.]</h3>
         <p>
           The Grand Challenge
         </p>
@@ -38,11 +47,11 @@ export default function Home({ allPostsData }) {
         <ul className={utilStyles.list}>
           {allPostsData.map(({ id, date, title }) => (
             <li className={utilStyles.listItem} key={id}>
-              {title}
+              <Link href={`/posts/${id}`}>{title}</Link>
               <br />
-              {id}
-              <br />
-              {date}
+              <small className={utilStyles.lightText}>
+                <Date dateString={date} />
+              </small>
             </li>
           ))}
         </ul>
