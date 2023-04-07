@@ -1,0 +1,24 @@
+# .env for environment variables
+---
+version: "3.8"
+services:
+  atemosta-dot-com:
+    container_name: "atemosta-dot-com"
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 4545:3000
+    restart: unless-stopped
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.atemosta.rule=Host(`atemosta.com`)"
+      # - "traefik.http.routers.atemosta.middlewares=auth"
+      - "traefik.http.routers.atemosta.entrypoints=web-secure"
+      - "traefik.http.routers.atemosta.tls=true"
+      - "traefik.http.routers.atemosta.tls.certResolver=default"
+    networks:
+      - traefik
+networks:
+  traefik:
+    external: true
