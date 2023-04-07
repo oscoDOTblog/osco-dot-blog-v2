@@ -4,12 +4,23 @@ import styles from '../styles/layout.module.css';
 import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
 import { SITE_NAME, SITE_TITLE } from '@/pages/config';
+import { bgWrap } from '../styles/bg.module.css';
 
 const name = SITE_NAME;
 export const siteTitle = SITE_TITLE;
 
 export default function Layout({ children, home }) {
   return (
+    <div>
+    <div className={bgWrap}>
+      <Image
+        alt="bg"
+        src="/bg/parasol.jpg"
+        layout="fill"
+        objectFit="cover"
+        quality={100}
+      />
+    </div>
     <div className={styles.container}>
       <Head>
         <link rel="icon" href="/favicon.ico" />
@@ -65,6 +76,7 @@ export default function Layout({ children, home }) {
           <Link href="/">← Back to home</Link>
         </div>
       )}
+    </div>
     </div>
   );
 }
