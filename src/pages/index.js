@@ -2,7 +2,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 // Config Imports
-import { SITE_TITLE } from './config';
+import { PAGES, SITE_ABOUT, SITE_TITLE } from './config';
 // Component Imports
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
@@ -29,21 +29,18 @@ export default function Home({ allPostsData }) {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <h3>[Welcome to <i>{SITE_TITLE}</i>, the library of ongoing stories for Atemosta's metaverse.]</h3>
-        <p>
-          The Grand Challenge
-        </p>
-        <p>
-          My Life is a Refrigerator
-        </p>
-        <p>
-          One-Shots
-        </p>
+        <h3>Welcome to <i>{SITE_TITLE}</i></h3>
+        <h4>{SITE_ABOUT}</h4>
+        {PAGES.map(({name, desc, link}) => (
+          <p key={name}>
+            <Link href={link}>{name}</Link> - {desc}
+          </p>
+        ))}
       </section>
 
       {/* Add this <section> tag below the existing <section> tag */}
       <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
-        <h2 className={utilStyles.headingLg}>Latest Chapters</h2>
+        <h2 className={utilStyles.headingLg}>Monthly Updates</h2>
         <ul className={utilStyles.list}>
           {allPostsData.map(({ id, date, title }) => (
             <li className={utilStyles.listItem} key={id}>
