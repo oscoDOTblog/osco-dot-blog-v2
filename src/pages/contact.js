@@ -1,19 +1,16 @@
-import Link from 'next/link';
 import Head from 'next/head';
 import Layout from '../components/layout';
-
 const pageName = "Contact"
 
-export default function FirstPost() {
+export default function Contact() {
     return (
       <Layout>        
         <Head>
           <title>{pageName}</title>
         </Head>
         <h1>{pageName}</h1>
-        <h2>
-          <Link href="/">← Back to home</Link>
-        </h2>
+        <p>For business inquiries, please email <b><i>ohaiyo+business@atemosta.com</i></b></p>
+        <p>For general questions, please email <b><i>ohaiyo+contact@atemosta.com</i></b></p>
       </Layout>
     );
   }
