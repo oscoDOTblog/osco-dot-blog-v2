@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import Layout from '../components/layout';
 import Link from 'next/link';
-import { SOCIALS } from './config';
+import { SOCIALS } from '../lib/config';
 import utilStyles from '../styles/utils.module.css';
 
 const pageName = "Socials"

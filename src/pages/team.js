@@ -2,7 +2,7 @@ import Head from 'next/head';
 import Image from 'next/image';
 import Layout from '../components/layout';
 import Link from 'next/link';
-import { TEAM, TEAM_IMAGES } from './config';
+import { TEAM, TEAM_IMAGES } from '../lib/config';
 import utilStyles from '../styles/utils.module.css';
 
 const pageName = "Team"

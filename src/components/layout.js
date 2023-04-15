@@ -3,7 +3,7 @@ import Image from 'next/image';
 import styles from '../styles/layout.module.css';
 import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
-import { SITE_NAME, SITE_TITLE } from '@/pages/config';
+import { SITE_NAME, SITE_TITLE } from '@/lib/config';
 import { bgWrap } from '../styles/bg.module.css';
 
 const name = SITE_NAME;

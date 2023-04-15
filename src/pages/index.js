@@ -3,7 +3,7 @@ import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
 // Config Imports
-import { PAGES, SITE_ABOUT, SITE_TITLE } from './config';
+import { PAGES, SITE_ABOUT, SITE_TITLE } from '../lib/config';
 // Component Imports
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
