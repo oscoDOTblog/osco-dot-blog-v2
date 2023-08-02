@@ -2,8 +2,8 @@
 ---
 version: "3.8"
 services:
-  atemosta-dot-com:
-    container_name: "atemosta-dot-com"
+  osco-dot-blog:
+    container_name: "osco-dot-blog"
     build:
       context: .
       dockerfile: Dockerfile
@@ -11,14 +11,20 @@ services:
       - 4545:3000
     restart: unless-stopped
     labels:
-      - "traefik.enable=true"
-      - "traefik.http.routers.atemosta.rule=Host(`atemosta.com`)"
-      # - "traefik.http.routers.atemosta.middlewares=auth"
-      - "traefik.http.routers.atemosta.entrypoints=web-secure"
-      - "traefik.http.routers.atemosta.tls=true"
-      - "traefik.http.routers.atemosta.tls.certResolver=default"
+      # Main
+      traefik.enable: true
+      traefik.http.middlewares.osco-dot-blog-web-redirect.redirectscheme.scheme: https
+      # Web
+      traefik.http.routers.osco-dot-blog-insecure.rule: Host(`osco.blog`)
+      traefik.http.routers.osco-dot-blog-insecure.entrypoints: web
+      traefik.http.routers.osco-dot-blog-insecure.middlewares: osco-dot-blog-web-redirect
+      # Websecure
+      traefik.http.routers.osco-dot-blog.rule: Host(`osco.blog`)
+      traefik.http.routers.osco-dot-blog.entrypoints: websecure
+      traefik.http.routers.osco-dot-blog.tls.certresolver: myresolver
     networks:
-      - traefik
+      - runtipi_tipi_main_network
 networks:
-  traefik:
+  runtipi_tipi_main_network:
     external: true
+

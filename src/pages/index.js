@@ -3,14 +3,13 @@ import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
 // Config Imports
-import { PAGES, SITE_ABOUT, SITE_TITLE } from '../lib/config';
+import { COOL_STUFF, DONATIONS, PROJECTS, SITE_ABOUT, SITE_TITLE } from '../lib/config';
 // Component Imports
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
 // Library Imports
 import { getSortedPostsData } from '../lib/posts';
 // Styling Imports
-import { bgWrap } from '../styles/bg.module.css'
 import utilStyles from '../styles/utils.module.css';
 
 
@@ -27,28 +26,72 @@ export default function Home({ allPostsData }) {
   return (
     <div>
       <Layout home>
-      {/* <Image
-        alt="background"
-        src="/bg/parasol.jpg"
-        layout="fill"
-        objectFit="cover"
-        quality={100}
-      /> */}
         <Head>
           <title>{siteTitle}</title>
         </Head>
+
+        {/* Intro + Projects */}
         <section className={utilStyles.headingMd}>
-          <h3>Welcome to <i>{SITE_TITLE}</i></h3>
-          <h4>{SITE_ABOUT}</h4>
-          {PAGES.map(({name, desc, link}) => (
+          {/* Intro */}
+          <center><h3><i>{SITE_TITLE}</i></h3></center>
+          <center><h4>{SITE_ABOUT}</h4></center>
+          {/* Stuff I'm Working On */}
+          <h2>Stuff I'm Working On</h2>
+          {PROJECTS.map(({name, desc, link}) => (
             <p key={name}>
               <Link href={link}>{name}</Link> - {desc}
             </p>
           ))}
         </section>
+        {/* Stuff I Support */}
+        {/* TODO */}
+        <section className={utilStyles.headingMd}>
+          <h2>Stuff I Support</h2>
+          <p>Coming soon...</p>
+          {/* {PROJECTS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link href={link}>{name}</Link> - {desc}
+            </p>
+          ))} */}
+        </section>
 
-        {/* Add this <section> tag below the existing <section> tag */}
-        <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
+        {/* Stuff To Support Me! */}
+        {/* TODO */}
+        <section className={utilStyles.headingMd}>
+          <h2>Stuff To Support Me!</h2>
+          {DONATIONS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link href={link}>{name}</Link> - {desc}
+            </p>
+          ))}
+          <h3>The Cool Stuff In Question</h3>
+          {COOL_STUFF.map((stuff) => (
+            <li key={stuff}>
+              {stuff}
+            </li>
+          ))}
+            <p>If you send a donation with Bitcoin or Monero, send me an email at <b><i>osco+gigachad@osco.blog</i></b></p>
+            <p><i>If you pay in cryptocurrency, you can get the same benefits but for 50% off! I really believe this technology will overcome fiat in the near future.</i></p>
+        </section>
+
+        {/* Most Recent Supporters */}
+        {/* TODO */}
+
+        {/* Socials */}
+        {/* TODO */}
+        <section className={utilStyles.headingMd}>
+          <h2>Socials</h2>
+          <p>Coming soon... but if you wanna reach out for anything, send me an email at <b><i>osco+ohaiyo@osco.blog</i></b></p>
+          {/* {PROJECTS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link href={link}>{name}</Link> - {desc}
+            </p>
+          ))} */}
+        </section>
+
+        {/* Blog */}
+        {/* TODO */}
+        {/* <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
           <h2 className={utilStyles.headingLg}>Monthly Updates</h2>
           <ul className={utilStyles.list}>
             {allPostsData.map(({ id, date, title }) => (
@@ -61,7 +104,10 @@ export default function Home({ allPostsData }) {
               </li>
             ))}
           </ul>
-        </section>
+        </section> */}
+
+        {/* Random Picture Archive */}
+        {/* TODO */}
       </Layout>
     </div>
   );
