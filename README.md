@@ -1,4 +1,4 @@
-# Lore
+# osco-dot-blog
 NextJS Blog
 
 ## Requirements
