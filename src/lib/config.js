@@ -76,14 +76,19 @@ const PROJECTS = [
     "link": "https://tgc.osco.blog"
   },
   {
+    "name": "Osco's Video Blog!",
+    "desc": "Join me as I talk to myself during long car rides because America hates public transporation",
+    "link": "https://www.youtube.com/@oscoDOTblog"
+  },
+  {
+    "name": "Myujen",
+    "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
+    "link": "https://myujen.com/"
+  },
+  {
       "name": "Debauchery Tea Party (Mastodon)",
       "desc": "A social media server for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
       "link": "https://debaucherytea.party/public/local"
-  },
-  {
-      "name": "Myujen",
-      "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
-      "link": "https://myujen.com/"
   },
   {
       "name": "SupaKnowVa",
