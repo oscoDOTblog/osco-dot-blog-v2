@@ -26,7 +26,7 @@ const DONATIONS = [
   }
 ]
 
-const PROJECTS = [
+const PROJECTS_OLD = [
     {
       "name": "Clown Math University",
       "desc": "An immersive narrative experience where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society!",
@@ -68,6 +68,30 @@ const PROJECTS = [
       "link": "https://waifu.bond"
   }
 ]
+
+const PROJECTS = [
+  {
+    "name": "The Grand Challenge",
+    "desc": "An ongoing story told in virtual reality about finding self-actualization",
+    "link": "https://tgc.osco.blog"
+  },
+  {
+      "name": "Debauchery Tea Party (Mastodon)",
+      "desc": "A social media server for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
+      "link": "https://debaucherytea.party/public/local"
+  },
+  {
+      "name": "Myujen",
+      "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
+      "link": "https://myujen.com/"
+  },
+  {
+      "name": "SupaKnowVa",
+      "desc": "A web show I do with my friends talking about how Kirito can beat Goku in fair anime fight",
+      "link": "https://www.youtube.com/@SupaKnowVa"
+  },
+]
+
 const SITE_ABOUT = "I like Anime, Decentralization, and Virtual Reality!"
 const SITE_NAME = "Osco's Blog"
 const SITE_TITLE = "Heyo, I'm Osco!"

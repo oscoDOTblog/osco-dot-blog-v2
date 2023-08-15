@@ -1,6 +1,6 @@
 ### build environment
 # pull official base image
-FROM node:18.15-alpine as build
+FROM node:20.5.1 as build
 
 # set working directory
 WORKDIR /app

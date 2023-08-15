@@ -2,8 +2,20 @@
 NextJS Blog
 
 ## Requirements
-`nvm install Hydrogen`
-Now using node v18.15.0 (npm v9.5.0) 
+Install NVM
+```
+TODO
+```
+
+Install `node v20.5.1 (npm v9.8.0)` via nvm
+```
+nvm install v20.5.1
+```
+
+(OPTIONAL) Set current version of node as global
+```
+nvm alias default v20.5.1
+```
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
