@@ -37,7 +37,7 @@ export default function Home({ allPostsData }) {
           <center><h4>{SITE_ABOUT}</h4></center>
           {/* Fancy Button! */}
           <center>
-            <Link href="https://email.osco.blog" passHref>
+            <Link href="https://news.osco.blog" passHref>
               <button className={buttonStyles.button}>
                 Sign Up for My Monthly Newsletter Here!!!
               </button>
