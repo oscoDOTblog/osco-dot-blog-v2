@@ -3,6 +3,11 @@ title: 'Episode 1 - The Video That Changed My Life (SPOILERS - It is about inves
 date: '2023-07-14'
 ---
 
+*"If you don’t like your destiny, don’t accept it. Instead have the courage to change it the way you want it to be."*
+
+- Naruto Uzumaki.
+---
+
 Hey everyone, my name is Oscar. The lights are on, and this is my first video for my YouTube channel. I was trying to figure out what kind of video I wanted to start with, and I didn't like the idea of just sitting and looking at a camera. It felt like I could be doing anything else. So, let's get into the intro. I really like anime, as you can see by my shirt. I also enjoy decentralization, which I'll discuss on this channel, along with virtual reality. It's the anime shirt again, and you can see some anime keychains. I'm not sure if they show up on camera, but there's an online keychain. Anyway, let's move on.
 
 Today is July 7-Eleven, and it happens to be Free Slurpee Day. I currently live in America, specifically in the suburbs of Virginia, near Washington DC. I'm just here chilling with my parents. The reason this is important is that in America, you're basically forced to rely on cars to get anywhere, and public transportation isn't always convenient or affordable. However, I hate driving because it gives me a lot of anxiety, especially when I'm alone. I usually go out of my way to pick someone up if they're on the way to a place I need to go, even if it's not the most efficient route. We don't get to spend much time together since we're all separated by cars and distances.
@@ -52,3 +57,11 @@ The speaker continues to explore the cryptocurrency market, finding Tai Zen's ad
 The speaker goes through the ups and downs of investing, experiencing gains and losses. They mention the Ukrainian War causing a global stock market crash but still maintain a strong conviction in the technology and its potential to unlock doors for people. They share their intention to become an entrepreneur, dissatisfied with how companies are run by treating employees as numbers. They want to make a difference in people's lives and are in search of a focus for their startup, potentially in virtual reality.
 
 Having learned how to invest and manage money, the speaker feels less stressed and more confident about their future. They share their website and invite people to visit, support, and interact with the content. Finally, they express their gratitude for listening to their long video.
+
+---
+
+Want to leave a comment? Leave a reply to the official Mastodon post! [https://debaucherytea.party/@osco/111029589030277126](https://debaucherytea.party/@osco/111029589030277126) 
+
+Don't have a Mastodon account? You can make one on my server for a limited time! [https://debaucherytea.party/auth/sign_up](https://debaucherytea.party/auth/sign_up)
+
+After sign ups are closed, you will have to juggle knives or impress me with another equivalent party trick in order to make an account... 
