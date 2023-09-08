@@ -81,19 +81,9 @@ const PROJECTS = [
     "link": "https://www.youtube.com/@oscoDOTblog"
   },
   {
-    "name": "Myujen",
-    "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
-    "link": "https://myujen.com/"
-  },
-  {
       "name": "Debauchery Tea Party (Mastodon)",
-      "desc": "A social media server for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
-      "link": "https://debaucherytea.party/public/local"
-  },
-  {
-      "name": "SupaKnowVa",
-      "desc": "A web show I do with my friends talking about how Kirito can beat Goku in fair anime fight",
-      "link": "https://www.youtube.com/@SupaKnowVa"
+      "desc": "A social media platform for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
+      "link": "https://debaucherytea.party/about"
   },
 ]
 
@@ -101,9 +91,46 @@ const SITE_ABOUT = "I like Anime, Decentralization, and Virtual Reality!"
 const SITE_NAME = "Osco's Blog"
 const SITE_TITLE = "Heyo, I'm Osco!"
 const SOCIALS = [
-  {"name": "Mastodon", "desc": "Open-source microblogging platform (Twitter alternative)", "link": "https://mastodon.social/@Atemostaody"},
-  {"name": "Odysee", "desc": "Open-source video platform (YouTube alternative)", "link": "https://odysee.com/@Atemosta"},
-  {"name": "Revolt", "desc": "Open-source messaging platform (Discord alternative)", "link": "https://app.revolt.chat/invite/S2H3wGSq"},
+  {
+    "name": "Email",
+    "desc": "osco+ohaiyo@osco.blog",
+    "link": "https://tutanota.com/"
+  },
+  {
+    "name": "Discord",
+    "desc": "osco",
+    "link": "https://discord.gg"
+  },
+  {   
+    "name": "Instagram", 
+    "desc": "oscoDOTblog", 
+    "link": "https://www.instagram.com/oscodotblog/"
+  },
+  {   
+    "name": "LunkedIn", 
+    "desc": "oscoDOTblog", 
+    "link": "https://www.linkedin.com/in/oscodotblog/"
+  },
+  {   
+    "name": "Mastodon", 
+    "desc": "@osco@debaucherytea.party", 
+    "link": "https://debaucherytea.party/@osco"
+  },
+  {   
+    "name": "Threads", 
+    "desc": "oscoDOTblog", 
+    "link": "https://www.threads.net/@oscoDOTblog"
+  },
+  {   
+    "name": "Twitter", 
+    "desc": "oscoDOTblog", 
+    "link": "https://twitter.com/oscoDOTblog"
+  },
+  {   
+    "name": "YouTube", 
+    "desc": "I mean I already posted this above, but yeah here it is again lol", 
+    "link": "https://www.youtube.com/@oscoDOTblog"
+  },
 ]
 export {
   COOL_STUFF,
@@ -112,5 +139,5 @@ export {
   SITE_ABOUT,
   SITE_NAME,
   SITE_TITLE,
-  SOCIALS,
+  SOCIALS
 }

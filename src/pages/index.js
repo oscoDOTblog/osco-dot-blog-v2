@@ -2,15 +2,19 @@
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-// Config Imports
-import { COOL_STUFF, DONATIONS, PROJECTS, SITE_ABOUT, SITE_TITLE } from '../lib/config';
+
 // Component Imports
+// import CopyToClipboard from '@/components/CopyToClipboard';
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
+
 // Library Imports
+import { COOL_STUFF, DONATIONS, PROJECTS, SITE_ABOUT, SITE_TITLE, SOCIALS } from '../lib/config';
 import { getSortedPostsData } from '../lib/posts';
+
 // Styling Imports
 import buttonStyles from '../styles/Button.module.css';
+import copyStyles from '../styles/copy.module.css'
 import utilStyles from '../styles/utils.module.css';
 
 export async function getStaticProps() {
@@ -47,7 +51,11 @@ export default function Home({ allPostsData }) {
           <h2>Stuff I'm Working On</h2>
           {PROJECTS.map(({name, desc, link}) => (
             <p key={name}>
-              <Link href={link}>{name}</Link> - {desc}
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a> 
+              </Link> - {desc}
             </p>
           ))}
         </section>
@@ -86,21 +94,23 @@ export default function Home({ allPostsData }) {
         {/* TODO */}
 
         {/* Socials */}
-        {/* TODO */}
         <section className={utilStyles.headingMd}>
-          <h2>Socials</h2>
-          <p>Coming soon... but if you wanna reach out for anything, send me an email at <b><i>osco+ohaiyo@osco.blog</i></b></p>
-          {/* {PROJECTS.map(({name, desc, link}) => (
+          <h2>Places I Hang Out</h2>
+          {SOCIALS.map(({name, desc, link}) => (
             <p key={name}>
-              <Link href={link}>{name}</Link> - {desc}
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a> 
+              </Link> - <b>{desc}</b>
+              {/* <CopyToClipboard className={copyStyles} text={desc} /> */}
             </p>
-          ))} */}
+          ))}
         </section>
 
         {/* Blog */}
-        {/* TODO */}
-        {/* <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
-          <h2 className={utilStyles.headingLg}>Monthly Updates</h2>
+        <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
+          <h2 className={utilStyles.headingLg}>Latest Blog Posts</h2>
           <ul className={utilStyles.list}>
             {allPostsData.map(({ id, date, title }) => (
               <li className={utilStyles.listItem} key={id}>
@@ -112,7 +122,7 @@ export default function Home({ allPostsData }) {
               </li>
             ))}
           </ul>
-        </section> */}
+        </section>
 
         {/* Random Picture Archive */}
         {/* TODO */}

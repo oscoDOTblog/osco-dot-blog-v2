@@ -1,10 +1,14 @@
 // NextJS Imports
 import Head from 'next/head';
+
 // Component Imports
 import Date from '../../components/date';
 import Layout from '../../components/layout';
+
 // Lib Imports
+import { EMBEDS } from '@/lib/embeds';
 import { getAllPostIds, getPostData } from '../../lib/posts';
+
 // Styling Imports
 import utilStyles from '../../styles/utils.module.css';
 
@@ -41,6 +45,8 @@ export default function Post({ postData }) {
         <div className={utilStyles.lightText}>
           <Date dateString={postData.date} />
         </div>
+        <br/>
+        <iframe width="560" height="315" src={EMBEDS[postData.id]} title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         <div dangerouslySetInnerHTML={{ __html: postData.contentHtml }} />
       </article>
     </Layout>
