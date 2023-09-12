@@ -9,7 +9,7 @@ import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
 
 // Library Imports
-import { COOL_STUFF, DONATIONS, PROJECTS, SITE_ABOUT, SITE_TITLE, SOCIALS } from '../lib/config';
+import { COOL_STUFF, DONATIONS, DONATE_URL, PROJECTS, SITE_ABOUT, SITE_TITLE, SOCIALS } from '../lib/config';
 import { getSortedPostsData } from '../lib/posts';
 
 // Styling Imports
@@ -124,6 +124,23 @@ export default function Home({ allPostsData }) {
           </ul>
         </section>
 
+        <section className={utilStyles.headingMd}>
+        <h2>Donations</h2>
+          <p>
+            If you want to 
+            <Link legacyBehavior href={"https://invidious.waifu.bond/watch?v=U9OQAySv184"}>
+              <a target="_blank" rel="noopener noreferrer">
+                {" toss a coin to your witcher"}
+              </a> 
+            </Link>
+            {", considering doing so here -> "}
+            <Link legacyBehavior href={DONATE_URL}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {DONATE_URL}
+                </a> 
+            </Link>
+          </p>
+        </section>
         {/* Random Picture Archive */}
         {/* TODO */}
       </Layout>

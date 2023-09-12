@@ -26,47 +26,67 @@ const DONATIONS = [
   }
 ]
 
-const PROJECTS_OLD = [
-    {
-      "name": "Clown Math University",
-      "desc": "An immersive narrative experience where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society!",
-      "link": "https://www.clown-math.university/"
+const DONATE_URL = "https://ko-fi.com/osco"
+
+const PORTFOLIO = [
+  {
+    "name": "Clown Math University",
+    "desc": "An immersive narrative experience where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society!",
+    "link": "https://www.clown-math.university/"
   },
   {
-      "name": "Debauchery Tea Party (Codeberg)",
-      "desc": "An open-source software organization building the the private and circular economy for the decentralized web",
-      "link": "https://codeberg.org/debauchery-tea-party"
+    "name": "Debauchery Tea Party (Codeberg)",
+    "desc": "An open-source software organization building the the private and circular economy for the decentralized web",
+    "link": "https://codeberg.org/debauchery-tea-party"
   },
   {
-      "name": "Debauchery Tea Party (Mastodon)",
-      "desc": "A social media server for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
-      "link": "https://debaucherytea.party/public/local"
+    "name": "FEH-Gauntlet-Bot",
+    "desc": "Notifications for Game Updates sent via Discord, Mastodon, Twitter, and Web Browser Notifications - Over 3,000 Twitter Folloers and 150 Discord Users",
+    "link": "https://feh.atos.to/"
   },
   {
-      "name": "Myujen",
-      "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
-      "link": "https://myujen.com/"
+    "name": "Immria", 
+    "desc": "Create virtual reality worlds for your web browser", 
+    "link": "https://x.com/Atemosta/status/1621273399250096128?s=20"
   },
   {
-      "name": "PP_ESports",
-      "desc": "A grassroots E-Sports organization focusing on onboarding new players into getting good in the least amount of time",
-      "link": "https://ppesports.pro"
+    "name": "Myujen",
+    "desc": "Generate assets for virtual reality experiences (right now limited to skyboxes)",
+    "link": "https://myujen.com/"
   },
   {
-      "name": "SupaKnowVa",
-      "desc": "A web show I do with my friends talking about how Kirito can beat Goku in fair anime fight",
-      "link": "https://www.youtube.com/@SupaKnowVa"
+    "name": "PP_ESports (Coming Soon!)",
+    "desc": "An E-Sports organization focused on onboarding prospective gamers into playing at a competitive level and creating local adult recreation leagues",
+    "link": "/"
   },
   {
-      "name": "UMU",
-      "desc": "A video series on my experiences using Monero (a privacy-focused cryptocurrency) in the circular economy (like buying groceries or anime figures)",
-      "link": "https://umu.osco.blog"
+    "name": "The Grand Challenge",
+    "desc": "An ongoing story told in virtual reality about finding self-actualization",
+    "link": "https://tgc.osco.blog"
   },
   {
-      "name": "Waifu.Bond",
-      "desc": "Various open-source project instances I have deployed for anyone to use!",
-      "link": "https://waifu.bond"
-  }
+    "name": "Tsotsi",
+    "desc": "A Keybase bot (soon Discord and Revolt) that converts social media links into their privacy-respecting counterparts such as Nitter, Teddit, and Invidious",
+    "link": "https://waifu.bond"
+  },
+]
+
+const PROJECTS_TODO = [
+  {
+    "name": "SupaKnowVa",
+    "desc": "A web show I do with my friends talking about how Kirito can beat Goku in fair anime fight",
+    "link": "https://www.youtube.com/@SupaKnowVa"
+  },
+  {
+    "name": "UMU",
+    "desc": "A video series on my experiences using Monero (a privacy-focused cryptocurrency) in the circular economy (like buying groceries or anime figures)",
+    "link": "https://umu.osco.blog"
+  },
+  {
+    "name": "Waifu.Bond",
+    "desc": "Various open-source project instances I have deployed for anyone to use!",
+    "link": "https://waifu.bond"
+}
 ]
 
 const PROJECTS = [
@@ -76,15 +96,25 @@ const PROJECTS = [
     "link": "https://tgc.osco.blog"
   },
   {
-    "name": "Osco's Video Blog!",
+    "name": "Osco's Video Blog",
     "desc": "Join me as I talk to myself during long car rides because America hates public transporation",
     "link": "https://www.youtube.com/@oscoDOTblog"
+  },
+  {
+    "name": "Osco's Stories", 
+    "desc": "A place where I occasionally upload a raw, unedited, creative writing story", 
+    "link": "http://lore.atemosta.com/blog/edge-of-eclipse/"
   },
   {
       "name": "Debauchery Tea Party (Mastodon)",
       "desc": "A social media platform for VRMMORPGs (virtual reality anime massive multiplayer online roleplaying games)",
       "link": "https://debaucherytea.party/about"
   },
+  {
+    "name": "Portfolio",
+    "desc": "A list of older projects I have worked on",
+    "link": "/portfolio"
+  }
 ]
 
 const SITE_ABOUT = "I like Anime, Decentralization, and Virtual Reality!"
@@ -135,6 +165,8 @@ const SOCIALS = [
 export {
   COOL_STUFF,
   DONATIONS,
+  DONATE_URL,
+  PORTFOLIO,
   PROJECTS,
   SITE_ABOUT,
   SITE_NAME,
