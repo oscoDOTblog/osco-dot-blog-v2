@@ -32,6 +32,8 @@ export default function Home({ allPostsData }) {
       <Layout home>
         <Head>
           <title>{siteTitle}</title>
+          {/* Plausible Analytics Tracking */}
+          <script defer data-domain="osco.blog" src="https://plausible.atemosta.com/js/script.js"></script>
         </Head>
 
         {/* Intro + Projects */}
