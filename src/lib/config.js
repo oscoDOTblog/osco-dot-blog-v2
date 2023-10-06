@@ -69,6 +69,11 @@ const PORTFOLIO = [
     "desc": "A Keybase bot (soon Discord and Revolt) that converts social media links into their privacy-respecting counterparts such as Nitter, Teddit, and Invidious",
     "link": "https://waifu.bond"
   },
+  {
+    "name": "Virtual Airport (WebXR)",
+    "desc": "I didn't make this, but I helped test it :^)",
+    "link": "https://virtualairport.z6.web.core.windows.net/"
+  },
 ]
 
 const PROJECTS_TODO = [
