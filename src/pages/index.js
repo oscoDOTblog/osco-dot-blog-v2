@@ -57,7 +57,7 @@ export default function Home({ allPostsData }) {
               </a> 
             </Link>
           </center>
-          <p>A immersive story about a mysterious virtual reality application where you play as one the last humans being hunted to extinction.</p>
+          <p>An immersive story about a mysterious virtual reality application where you play as one the last humans being hunted to extinction.</p>
           <Link legacyBehavior href={"https://tgc.atos.to"}>
             <a target="_blank" rel="noopener noreferrer">
               <p>Click here or the image above to start the first chapter of the story.</p>
