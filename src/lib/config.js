@@ -141,7 +141,7 @@ const PROJECTS = [
   {
     "name": "Sponsor",
     "desc": "Donate or subscribe to me and get cool stuff in return!",
-    "link": "https://ko-fi.com/osco"
+    "link": "https://ko-fi.com/osco/tiers#"
   },
 ]
 const SITE_NAME = "Heyo, I'm Osco!"
