@@ -89,7 +89,7 @@ const PROJECTS_TODO = [
 }
 ]
 
-const PROJECTS = [
+const PROJECTS_OLD = [
   {
     "name": "The Grand Challenge",
     "desc": "An ongoing story told in virtual reality about finding self-actualization",
@@ -117,9 +117,30 @@ const PROJECTS = [
   }
 ]
 
-const SITE_ABOUT = "I like Anime, Decentralization, and Virtual Reality!"
-const SITE_NAME = "Osco's Blog"
-const SITE_TITLE = "Heyo, I'm Osco!"
+const PROJECTS = [
+  {
+    "name": "Atemosta",
+    "desc": "My virtual reality startup",
+    "link": "https://atemosta.com"
+  },
+  {
+    "name": "Projects",
+    "desc": "Stuff I'm working on",
+    "link": "/projects"
+  },
+  {
+    "name": "Socials",
+    "desc": "Call me, beep me, if you wanna reach me",
+    "link": "/socials"
+  },
+  {
+    "name": "Sponsor",
+    "desc": "Support my work and get cool stuff in return! (Clicking this link will redirect you to Atemosta's sponsor page)",
+    "link": "https://atemosta.com/sponsor"
+  },
+]
+const SITE_NAME = "Heyo, I'm Osco!"
+const SITE_TITLE = "I like Anime, Decentralization, and Virtual Reality!"
 const SOCIALS = [
   {
     "name": "Email",
@@ -147,8 +168,13 @@ const SOCIALS = [
     "link": "https://debaucherytea.party/@osco"
   },
   {   
+    "name": "Odysee", 
+    "desc": "@Osco", 
+    "link": "https://odysee.com/@Osco:b"
+  },
+  {   
     "name": "Threads", 
-    "desc": "oscoDOTblog", 
+    "desc": "@oscoDOTblog", 
     "link": "https://www.threads.net/@oscoDOTblog"
   },
   {   
@@ -158,18 +184,20 @@ const SOCIALS = [
   },
   {   
     "name": "YouTube", 
-    "desc": "I mean I already posted this above, but yeah here it is again lol", 
+    "desc": "@oscoDOTblog", 
     "link": "https://www.youtube.com/@oscoDOTblog"
   },
 ]
+const TGC_LINK = "https://tgc.atos.to"
+
 export {
   COOL_STUFF,
   DONATIONS,
   DONATE_URL,
   PORTFOLIO,
   PROJECTS,
-  SITE_ABOUT,
   SITE_NAME,
   SITE_TITLE,
-  SOCIALS
+  SOCIALS,
+  TGC_LINK
 }

@@ -1,4 +1,4 @@
-git pull origin main
+git pull
 docker compose down
 docker compose build
 docker compose up -d

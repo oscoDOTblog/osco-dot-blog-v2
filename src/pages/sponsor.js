@@ -14,9 +14,9 @@ import { PORTFOLIO } from '@/lib/config';
 import utilStyles from '../styles/utils.module.css';
 
 // Global Variables
-const pageName = "Portfolio"
+const pageName = "Sponsor"
 
-const Portfolio = () => {
+const Sponsor = () => {
   return (
     <div>
       <Layout>
@@ -25,7 +25,8 @@ const Portfolio = () => {
         </Head>
         <section className={utilStyles.headingMd}>
           <h2>{pageName}</h2>
-          {PORTFOLIO.map(({name, desc, link}) => (
+          <p>Thank you for c</p>
+          {/* {PORTFOLIO.map(({name, desc, link}) => (
             <p key={name}>
               <Link legacyBehavior href={link}>
                 <a target="_blank" rel="noopener noreferrer">
@@ -33,11 +34,11 @@ const Portfolio = () => {
                 </a> 
               </Link> - {desc}
             </p>
-          ))}
+          ))} */}
         </section>
       </Layout>
     </div>
   )
 }
 
-export default Portfolio
+export default Sponsor
