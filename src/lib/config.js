@@ -140,8 +140,8 @@ const PROJECTS = [
   },
   {
     "name": "Sponsor",
-    "desc": "Support my work and get cool stuff in return! (Clicking this link will redirect you to Atemosta's sponsor page)",
-    "link": "https://atemosta.com/sponsor"
+    "desc": "Donate or subscribe to me and get cool stuff in return!",
+    "link": "https://ko-fi.com/osco"
   },
 ]
 const SITE_NAME = "Heyo, I'm Osco!"
