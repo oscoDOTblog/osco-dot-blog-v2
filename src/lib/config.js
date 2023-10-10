@@ -129,11 +129,6 @@ const PROJECTS = [
     "link": "https://atemosta.com"
   },
   {
-    "name": "Projects",
-    "desc": "Stuff I'm working on",
-    "link": "/projects"
-  },
-  {
     "name": "Socials",
     "desc": "Call me, beep me, if you wanna reach me",
     "link": "/socials"
