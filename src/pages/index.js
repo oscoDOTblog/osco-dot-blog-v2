@@ -79,7 +79,7 @@ export default function Home({ allPostsData }) {
               alt=""
             />
           </center>
-          <p>A podcast series where I explore the fascinating lives of my amazing friends</p>
+          <p>A podcast series where I discuss topics revolving around anime, decentralization, and virtual reality while exploring the fascinating lives of my amazing friends</p>
           <ul className={utilStyles.list}>
             {allPostsData.map(({ id, date, title }) => (
               <li className={utilStyles.listItem} key={id}>
