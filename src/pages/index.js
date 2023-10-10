@@ -63,7 +63,7 @@ export default function Home({ allPostsData }) {
               <p>Click here or the image above to start the first chapter of the story.</p>
             </a>
           </Link>
-          <p>You can play on mobile, desktop, and in virtual reality!</p>
+           {/* <p>You can play on mobile, desktop, and in virtual reality!</p> */}
         </section>
 
         {/* Podcast */}
@@ -79,7 +79,7 @@ export default function Home({ allPostsData }) {
               alt=""
             />
           </center>
-          <p>A podcast series where I discuss fun topics while exploring the fascinating lives of my amazing friends</p>
+          <p>A podcast series where I discuss fun topics while exploring the fascinating lives of my amazing friends.</p>
           <ul className={utilStyles.list}>
             {allPostsData.map(({ id, date, title }) => (
               <li className={utilStyles.listItem} key={id}>
