@@ -164,8 +164,8 @@ const SOCIALS = [
   },
   {   
     "name": "Mastodon", 
-    "desc": "@osco@debaucherytea.party", 
-    "link": "https://debaucherytea.party/@osco"
+    "desc": "@osco@mastodon.social", 
+    "link": "https://mastodon.social/@osco"
   },
   {   
     "name": "Odysee", 
