@@ -10,7 +10,7 @@ import Layout, { siteTitle } from '../components/layout';
 import NewsletterButton from '@/components/NewsletterButton';
 
 // Library Imports
-import { PROJECTS, SITE_NAME, SITE_TITLE, TGC_LINK } from '../lib/config';
+import { COLLABORATIONS, PROJECTS, RANDOM, SITE_NAME, SITE_TITLE } from '../lib/config';
 import { getSortedPostsData } from '../lib/posts';
 
 // Styling Imports
@@ -40,74 +40,41 @@ export default function Home({ allPostsData }) {
           <center><h3><i>{SITE_TITLE}</i></h3></center>
         </section>
 
-        {/* The Grand Challenge */}
-        <section className={utilStyles.headingMd}>
-        <h2 className={utilStyles.headingLg}>The Grand Challenge</h2>
-          <center>
-            <Link legacyBehavior href={"https://tgc.atos.to"}>
-              <a target="_blank" rel="noopener noreferrer">
-                <Image
-                  priority
-                  src="/images/anim-pix.png"
-                  className={utilStyles.borderCircle}
-                  height={200}
-                  width={200}
-                  alt=""
-                />
-              </a> 
-            </Link>
-          </center>
-          <p>An immersive story about a mysterious virtual reality application where you play as one the last humans being hunted to extinction.</p>
-          <Link legacyBehavior href={"https://tgc.atos.to"}>
-            <a target="_blank" rel="noopener noreferrer">
-              <p>Click here or the image above to start the first chapter of the story.</p>
-            </a>
-          </Link>
-           {/* <p>You can play on mobile, desktop, and in virtual reality!</p> */}
-        </section>
-
-        {/* Podcast */}
-        <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
-          <h2 className={utilStyles.headingLg}>Latest oscoDOTblog Episodes</h2>
-          <center>
-            <Image
-              priority
-              src="/images/lord.jpg"
-              className={utilStyles.borderCircle}
-              height={200}
-              width={200}
-              alt=""
-            />
-          </center>
-          <p>A podcast series where I discuss fun topics while exploring the fascinating lives of my amazing friends.</p>
-          <ul className={utilStyles.list}>
-            {allPostsData.map(({ id, date, title }) => (
-              <li className={utilStyles.listItem} key={id}>
-                <Link href={`/posts/${id}`}>{title}</Link>
-                <br />
-                <small className={utilStyles.lightText}>
-                  <Date dateString={date} />
-                </small>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Intro + Projects */}
+        {/* Projects */}
         <section className={utilStyles.headingMd}>
           {/* Stuff I'm Working On */}
-          <h2>The Neighborhood</h2>
-          <center>
-            <Image
-              priority
-              src="/images/profile.jpg"
-              className={utilStyles.borderCircle}
-              height={200}
-              width={200}
-              alt=""
-            />
-          </center>
+          <h2>Projects - Stuff I'm Working On</h2>
           {PROJECTS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a>
+              </Link> - {desc}
+            </p>
+          ))}
+        </section>
+
+        {/* Collaborations */}
+        <section className={utilStyles.headingMd}>
+          {/* Stuff I'm Working On */}
+          <h2>Collaborations - Stuff I'm Helping Make</h2>
+          {COLLABORATIONS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a>
+              </Link> - {desc}
+            </p>
+          ))}
+        </section>
+
+       {/* Collaborations */}
+       <section className={utilStyles.headingMd}>
+          {/* Stuff I'm Working On */}
+          <h2>Random - I literally can't think of a better name lol hmu if you do</h2>
+          {RANDOM.map(({name, desc, link}) => (
             <p key={name}>
               <Link href={link}>
                 {name}
@@ -115,6 +82,7 @@ export default function Home({ allPostsData }) {
             </p>
           ))}
         </section>
+
       </Layout>
     </div>
   );

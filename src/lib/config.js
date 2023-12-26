@@ -1,3 +1,16 @@
+const COLLABORATIONS = [
+  {
+    "name": "Clown Math University",
+    "desc": "An visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
+    "link": "https://www.clown-math.university/"
+  },
+  {
+    "name": "SupaKnowVa",
+    "desc": "Five-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
+    "link": "https://www.youtube.com/@BackdropMP"
+  },
+]
+
 const COOL_STUFF = [
   "Exclusive group chat where I share terrible drawings of anime characters",
   "Access to my growing collection of assets for creating virtual reality experiences",
@@ -29,11 +42,6 @@ const DONATIONS = [
 const DONATE_URL = "https://ko-fi.com/osco"
 
 const PORTFOLIO = [
-  {
-    "name": "Clown Math University",
-    "desc": "An immersive narrative experience where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society!",
-    "link": "https://www.clown-math.university/"
-  },
   {
     "name": "Debauchery Tea Party (Codeberg)",
     "desc": "An open-source software organization building the the private and circular economy for the decentralized web",
@@ -76,35 +84,7 @@ const PORTFOLIO = [
   },
 ]
 
-const PROJECTS_TODO = [
-  {
-    "name": "SupaKnowVa",
-    "desc": "A web show I do with my friends talking about how Kirito can beat Goku in fair anime fight",
-    "link": "https://www.youtube.com/@SupaKnowVa"
-  },
-  {
-    "name": "UMU",
-    "desc": "A video series on my experiences using Monero (a privacy-focused cryptocurrency) in the circular economy (like buying groceries or anime figures)",
-    "link": "https://umu.osco.blog"
-  },
-  {
-    "name": "Waifu.Bond",
-    "desc": "Various open-source project instances I have deployed for anyone to use!",
-    "link": "https://waifu.bond"
-}
-]
-
 const PROJECTS_OLD = [
-  {
-    "name": "The Grand Challenge",
-    "desc": "An ongoing story told in virtual reality about finding self-actualization",
-    "link": "https://tgc.osco.blog"
-  },
-  {
-    "name": "Osco's Video Blog",
-    "desc": "Join me as I talk to myself during long car rides because America hates public transporation",
-    "link": "https://www.youtube.com/@oscoDOTblog"
-  },
   {
     "name": "Osco's Stories", 
     "desc": "A place where I occasionally upload a raw, unedited, creative writing story", 
@@ -119,14 +99,42 @@ const PROJECTS_OLD = [
     "name": "Portfolio",
     "desc": "A list of older projects I have worked on",
     "link": "/portfolio"
+  },
+  {
+    "name": "UMU",
+    "desc": "A video series on my experiences using Monero (a privacy-focused cryptocurrency) in the circular economy (like buying groceries or anime figures)",
+    "link": "https://umu.osco.blog"
   }
 ]
 
 const PROJECTS = [
   {
     "name": "Atemosta",
-    "desc": "My virtual reality startup",
+    "desc": "We tell stories in virtual reality for the open web",
     "link": "https://atemosta.com"
+  },
+  {
+    "name": "The Grand Challenge",
+    "desc": "Share your thoughts and sensations with your virtual reality avatar as you try to survive in a post-apocalyptic world",
+    "link": "https://tgc.atos.to"
+  },
+  {
+    "name": "oscoDOTblog",
+    "desc": "A podcast series where I discuss fun topics while exploring the fascinating lives of my amazing friends.",
+    "link": "https://www.youtube.com/@oscoDOTblog"
+  },
+  {
+    "name": "waifuDOTbond",
+    "desc": "Various open-source project instances I have deployed for anyone to use",
+    "link": "https://waifu.bond"
+  }
+]
+
+const RANDOM = [
+  {
+    "name": "Anime (TODO)",
+    "desc": "Blog posts about anime I've watched heehee",
+    "link": "/anime"
   },
   {
     "name": "Socials",
@@ -139,6 +147,7 @@ const PROJECTS = [
     "link": "https://ko-fi.com/osco/tiers#"
   },
 ]
+
 const SITE_NAME = "Heyo, I'm Osco!"
 const SITE_TITLE = "I like Anime, Decentralization, and Virtual Reality!"
 const SOCIALS = [
@@ -191,11 +200,13 @@ const SOCIALS = [
 const TGC_LINK = "https://tgc.atos.to"
 
 export {
+  COLLABORATIONS,
   COOL_STUFF,
   DONATIONS,
   DONATE_URL,
   PORTFOLIO,
   PROJECTS,
+  RANDOM,
   SITE_NAME,
   SITE_TITLE,
   SOCIALS,
