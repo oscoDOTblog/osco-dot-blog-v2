@@ -12,7 +12,7 @@ const COLLABORATIONS = [
   {
     "name": "Unspoken by Team Signcraft",
     "desc": "Learn American Sign Language (ASL) in mixed reality",
-    "link": "https://tsc.atos.to"
+    "link": "https://github.com/RingoKam/unspoken"
   },
 ]
 
