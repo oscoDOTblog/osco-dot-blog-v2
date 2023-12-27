@@ -1,13 +1,18 @@
 const COLLABORATIONS = [
   {
     "name": "Clown Math University",
-    "desc": "An visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
+    "desc": "A visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
     "link": "https://www.clown-math.university/"
   },
   {
     "name": "SupaKnowVa",
     "desc": "Five-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
     "link": "https://www.youtube.com/@BackdropMP"
+  },
+  {
+    "name": "Unspoken by Team Signcraft",
+    "desc": "Learn American Sign Language (ASL) in mixed reality",
+    "link": "https://tsc.atos.to"
   },
 ]
 
