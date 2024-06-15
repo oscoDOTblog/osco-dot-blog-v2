@@ -73,6 +73,21 @@ export default function Home({ allPostsData }) {
         {/* Intro */}
         <section className={utilStyles.headingMd}>
 
+        <center>
+            <Link legacyBehavior href={"https://tgc.atos.to"}>
+              <a target="_blank" rel="noopener noreferrer">
+                <Image
+                  priority
+                  src="/images/anim-pix.png"
+                  className={utilStyles.borderCircle}
+                  height={200}
+                  width={200}
+                  alt=""
+                />
+              </a> 
+            </Link>
+          </center>
+
           <p>I'm currently working on <ExternalLink name="The Grand Challenge" url ={tgcUrl} />, an immersive story where you share thoughts and sensations with your virtual reality avatar...</p>
           
           <p>It can be experienced on desktop, mobile, <b>BUT ESPECIALLY</b>, <ExternalLink name="virtual reality web browsers!" url={webxrUrl} /></p>
