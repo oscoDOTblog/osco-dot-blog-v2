@@ -74,7 +74,7 @@ export default function Home({ allPostsData }) {
         <section className={utilStyles.headingMd}>
 
         <center>
-            <Link legacyBehavior href={"https://tgc.atos.to"}>
+            <Link legacyBehavior href={tgcUrl}>
               <a target="_blank" rel="noopener noreferrer">
                 <Image
                   priority
