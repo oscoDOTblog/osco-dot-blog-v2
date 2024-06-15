@@ -92,7 +92,7 @@ export default function Home({ allPostsData }) {
           
           <p>It can be experienced on desktop, mobile, <b>BUT ESPECIALLY</b>, <ExternalLink name="virtual reality web browsers!" url={webxrUrl} /></p>
 
-          <p>I also have a <ExternalLink name="blog" url ={blogUrl} /> with weekly posts about my progress and stories I want to share</p>
+          <p>I also have a <ExternalLink name="blog" url ={blogUrl} /> with weekly posts about my progress and stories I want to share.</p>
 
         </section>
 
