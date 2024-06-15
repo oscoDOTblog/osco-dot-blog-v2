@@ -6,14 +6,14 @@ const COLLABORATIONS = [
   },
   {
     "name": "SupaKnowVa",
-    "desc": "Five-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
+    "desc": "Three recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
     "link": "https://www.youtube.com/@BackdropMP"
   },
-  {
-    "name": "Unspoken by Team Signcraft",
-    "desc": "Learn American Sign Language (ASL) in mixed reality",
-    "link": "https://github.com/RingoKam/unspoken"
-  },
+  // {
+  //   "name": "Unspoken by Team Signcraft",
+  //   "desc": "Learn American Sign Language (ASL) in mixed reality",
+  //   "link": "https://github.com/RingoKam/unspoken"
+  // },
 ]
 
 const COOL_STUFF = [
@@ -154,7 +154,7 @@ const RANDOM = [
 ]
 
 const SITE_NAME = "Heyo, I'm Osco!"
-const SITE_TITLE = "I like Anime, Decentralization, and Virtual Reality!"
+const SITE_TITLE = "I quit my job to tell stories in virtual reality!"
 const SOCIALS = [
   {
     "name": "Email",
