@@ -45,11 +45,11 @@ const SOCIALS = [
     "desc": "osco+ohaiyo@osco.blog",
     "link": "https://tutanota.com/"
   },
-  {
-    "name": "Discord",
-    "desc": "osco",
-    "link": "https://discord.gg"
-  },
+  // {
+  //   "name": "Discord",
+  //   "desc": "osco",
+  //   "link": "https://discord.gg"
+  // },
   {   
     "name": "Instagram", 
     "desc": "oscoDOTblog", 
@@ -65,11 +65,11 @@ const SOCIALS = [
     "desc": "@osco@mastodon.social", 
     "link": "https://mastodon.social/@osco"
   },
-  {   
-    "name": "Odysee", 
-    "desc": "@Osco", 
-    "link": "https://odysee.com/@Osco:b"
-  },
+  // {   
+  //   "name": "Odysee", 
+  //   "desc": "@Osco", 
+  //   "link": "https://odysee.com/@Osco:b"
+  // },
   {   
     "name": "Threads", 
     "desc": "@oscoDOTblog", 

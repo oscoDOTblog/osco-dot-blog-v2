@@ -7,6 +7,7 @@ import Link from 'next/link';
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
 import NewsletterButton from '@/components/NewsletterButton';
+import FooterSocial from '@/components/FooterSocial';
 
 // Library Imports
 import { COLLABORATIONS, MAIN_PROJECT, SITE_NAME, SITE_TITLE } from '../lib/config';
@@ -83,16 +84,15 @@ export default function Home({ allPostsData }) {
           </center>
 
           <p>I'm currently working on <b><ExternalLink name={MAIN_PROJECT["name"]} url ={MAIN_PROJECT["link"]} /></b>, an app to teach you any dance at your own pace with mixed reality and AI</p>
-          
+
+          <p>You can also visit my <Link href="/socials"><b>socials</b></Link> to see what I'm up to</p>
+
         </section>
-        <br/>
 
         {/* Collaborations */}
         <section className={utilStyles.headingMd}>
           {/* Stuff I'm Working On */}
-          <b>I'm also working on some other stuff...</b>
-          <br/>
-          <br/>
+          <h4>Other stuff I'm working on...</h4>
           {COLLABORATIONS.map(({name, desc, link, img}) => (
             <div key={name}>
               <Link legacyBehavior href={link}>
@@ -117,11 +117,9 @@ export default function Home({ allPostsData }) {
         </section>
         <br/>
 
-        <b>Wanna stay in touch?</b>
-        <NewsletterButton/>
-      
+        <h4>Wanna stay in touch?</h4>
+        <NewsletterButton/>      
       </Layout>
-
     </div>
   );
 }
