@@ -2,7 +2,7 @@ const COLLABORATIONS = [
   {
     "name": "SAO Menu",
     "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
-    "img": "/banners/sao-menu.GIF",
+    "img": "/banners/sao-menu.png",
     "link": "https://sao.atos.to/"
   },
   {
