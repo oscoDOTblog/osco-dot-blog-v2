@@ -10,17 +10,12 @@ import Layout, { siteTitle } from '../components/layout';
 import NewsletterButton from '@/components/NewsletterButton';
 
 // Library Imports
-import { COLLABORATIONS, PROJECTS, RANDOM, SITE_NAME, SITE_TITLE } from '../lib/config';
+import { COLLABORATIONS, MAIN_PROJECT, SITE_NAME, SITE_TITLE } from '../lib/config';
 import { getSortedPostsData } from '../lib/posts';
 
 // Styling Imports
 import copyStyles from '../styles/copy.module.css'
 import utilStyles from '../styles/utils.module.css';
-
-// Global Variables
-const blogUrl = "https://blog.osco.blog"
-const tgcUrl = "https://tgc.atos.to"
-const webxrUrl = "https://www.youtube.com/watch?v=06N43MNBmIQ"
 
 export async function getStaticProps() {
   const allPostsData = getSortedPostsData();
@@ -74,11 +69,11 @@ export default function Home({ allPostsData }) {
         <section className={utilStyles.headingMd}>
 
         <center>
-            <Link legacyBehavior href={tgcUrl}>
+            <Link legacyBehavior href={MAIN_PROJECT["link"]}>
               <a target="_blank" rel="noopener noreferrer">
                 <Image
                   priority
-                  src="/images/anim-pix.png"
+                  src={MAIN_PROJECT["img"]}
                   className={utilStyles.borderCircle}
                   height={200}
                   width={200}
@@ -88,12 +83,8 @@ export default function Home({ allPostsData }) {
             </Link>
           </center>
 
-          <p>I'm currently working on <ExternalLink name="The Grand Challenge" url ={tgcUrl} />, an immersive story where you share thoughts and sensations with your virtual reality avatar...</p>
+          <p>I'm currently working on <ExternalLink name={MAIN_PROJECT["name"]} url ={MAIN_PROJECT["link"]} />, an app to teach you any dance at your own pace with mixed reality and AI</p>
           
-          <p>It can be experienced on desktop, mobile, <b>BUT ESPECIALLY</b>, <ExternalLink name="virtual reality web browsers!" url={webxrUrl} /></p>
-
-          <p>I also have a <ExternalLink name="blog" url ={blogUrl} /> with weekly posts about my progress and stories I want to share.</p>
-
         </section>
 
         {/* Collaborations */}
@@ -108,7 +99,7 @@ export default function Home({ allPostsData }) {
                     src={img}
                     alt={name}
                     width={800}
-                    height={450}
+                    height={400}
                   />
                 </a>
               </Link>

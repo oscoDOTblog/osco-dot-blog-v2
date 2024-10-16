@@ -1,5 +1,17 @@
 const COLLABORATIONS = [
   {
+    "name": "SAO Menu",
+    "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
+    "img": "/banners/sao-menu.GIF",
+    "link": "https://sao.atos.to/"
+  },
+  {
+    "name": "My Creative Writing Blog",
+    "desc": "A blog with th fictional stories I'm working on",
+    "img": "/banners/stories-banner.jpg",
+    "link": "https://stories.osco.blog"
+  },
+  {
     "name": "Clown Math University",
     "desc": "A visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
     "img": "/banners/cmu-banner.jpg",
@@ -17,6 +29,14 @@ const COLLABORATIONS = [
   //   "link": "https://github.com/RingoKam/unspoken"
   // },
 ]
+
+const MAIN_PROJECT = {
+  "name": "Sway XR",
+  "desc": "An app to teach you any dance at your own pace with mixed reality and AI",
+  "img": "/images/sway.jpg",
+  "link": "https://sway.quest"
+}
+
 const SITE_NAME = "Heyo, I'm Osco!"
 const SITE_TITLE = "I quit my corporate job to explore AI, VR, and Storytelling!"
 const SOCIALS = [
@@ -70,6 +90,7 @@ const TGC_LINK = "https://tgc.atos.to"
 
 export {
   COLLABORATIONS,
+  MAIN_PROJECT,
   SITE_NAME,
   SITE_TITLE,
   SOCIALS,
