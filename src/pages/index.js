@@ -100,14 +100,26 @@ export default function Home({ allPostsData }) {
         <section className={utilStyles.headingMd}>
           {/* Stuff I'm Working On */}
           <h4>I'm Also Helping Make Some Other Stuff...</h4>
-          {COLLABORATIONS.map(({name, desc, link}) => (
-            <p key={name}>
+          {COLLABORATIONS.map(({name, desc, link, img}) => (
+            <div key={name}>
               <Link legacyBehavior href={link}>
                 <a target="_blank" rel="noopener noreferrer">
-                  {name}
+                  <Image
+                    src={img}
+                    alt={name}
+                    width={800}
+                    height={450}
+                  />
                 </a>
-              </Link> - {desc}
-            </p>
+              </Link>
+              <p>
+                <Link legacyBehavior href={link}>
+                  <a target="_blank" rel="noopener noreferrer">
+                    {name}
+                  </a>
+                </Link> - {desc}
+              </p>
+            </div>
           ))}
         </section>
 
