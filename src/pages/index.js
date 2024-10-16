@@ -4,7 +4,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 // Component Imports
-// import CopyToClipboard from '@/components/CopyToClipboard';
 import Date from '../components/date';
 import Layout, { siteTitle } from '../components/layout';
 import NewsletterButton from '@/components/NewsletterButton';
@@ -86,11 +85,14 @@ export default function Home({ allPostsData }) {
           <p>I'm currently working on <b><ExternalLink name={MAIN_PROJECT["name"]} url ={MAIN_PROJECT["link"]} /></b>, an app to teach you any dance at your own pace with mixed reality and AI</p>
           
         </section>
+        <br/>
 
         {/* Collaborations */}
         <section className={utilStyles.headingMd}>
           {/* Stuff I'm Working On */}
-          <h4>I'm also working on some other stuff...</h4>
+          <b>I'm also working on some other stuff...</b>
+          <br/>
+          <br/>
           {COLLABORATIONS.map(({name, desc, link, img}) => (
             <div key={name}>
               <Link legacyBehavior href={link}>
@@ -113,8 +115,13 @@ export default function Home({ allPostsData }) {
             </div>
           ))}
         </section>
+        <br/>
 
+        <b>Wanna stay in touch?</b>
+        <NewsletterButton/>
+      
       </Layout>
+
     </div>
   );
 }

@@ -7,7 +7,7 @@ const NewsletterButton = () => {
     <div>
       <Link href="https://news.osco.blog" passHref>
         <button className={buttonStyles.button}>
-          Sign Up for My Newletters Here!!!
+          Sign Up for My Newletter Here!!!
         </button>
       </Link>
     </div>
