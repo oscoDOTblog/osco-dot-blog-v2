@@ -85,7 +85,7 @@ export default function Home({ allPostsData }) {
 
           <p>I'm currently working on <b><ExternalLink name={MAIN_PROJECT["name"]} url ={MAIN_PROJECT["link"]} /></b>, an app to teach you any dance at your own pace with mixed reality and AI</p>
 
-          <p>You can also visit my <Link href="/socials"><b>socials</b></Link> to see what I'm up to</p>
+          <p>You can also visit my <Link href="/socials"><b>socials</b></Link> to see what I'm up to, but I'm most active on my <Link href="https://bsky.app/profile/osco.bsky.social"><b>Bluesky</b></Link> account</p>
 
         </section>
 
@@ -95,16 +95,6 @@ export default function Home({ allPostsData }) {
           <h4>Other stuff I'm working on...</h4>
           {COLLABORATIONS.map(({name, desc, link, img}) => (
             <div key={name}>
-              <Link legacyBehavior href={link}>
-                <a target="_blank" rel="noopener noreferrer">
-                  <Image
-                    src={img}
-                    alt={name}
-                    width={800}
-                    height={400}
-                  />
-                </a>
-              </Link>
               <p>
                 <Link legacyBehavior href={link}>
                   <a target="_blank" rel="noopener noreferrer">

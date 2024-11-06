@@ -45,11 +45,11 @@ const SOCIALS = [
     "desc": "osco+ohaiyo@osco.blog",
     "link": "https://tutanota.com/"
   },
-  // {
-  //   "name": "Discord",
-  //   "desc": "osco",
-  //   "link": "https://discord.gg"
-  // },
+  {
+    "name": "Bluesky",
+    "desc": "osco",
+    "link": "https://bsky.app/profile/osco.bsky.social"
+  },
   {   
     "name": "Instagram", 
     "desc": "oscoDOTblog", 
