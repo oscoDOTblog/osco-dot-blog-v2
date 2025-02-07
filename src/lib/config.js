@@ -63,7 +63,7 @@ const SOCIALS = [
   {   
     "name": "Mastodon", 
     "desc": "@osco@mastodon.social", 
-    "link": "https://mastodon.social/@osco"
+    "link": "https://mastodon.social/@oscoDOTblog"
   },
   // {   
   //   "name": "Odysee", 
