@@ -46,7 +46,9 @@ export default function Post({ postData }) {
           <Date dateString={postData.date} />
         </div>
         <br/>
-        <iframe width="560" height="315" src={EMBEDS[postData.id]} title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        {EMBEDS[postData.id] && (
+          <iframe width="560" height="315" src={EMBEDS[postData.id]} title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+        )}
         <div dangerouslySetInnerHTML={{ __html: postData.contentHtml }} />
       </article>
     </Layout>
