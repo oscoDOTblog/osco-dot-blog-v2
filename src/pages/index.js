@@ -103,7 +103,7 @@ export default function Home({ allPostsData }) {
               />
             </b>
             , an app to teach you any dance at your own pace with mixed reality
-            and AI
+            and AI!
           </p>
 
           <p>
@@ -112,8 +112,8 @@ export default function Home({ allPostsData }) {
               <b>socials</b>
             </Link>{" "}
             to see what I'm up to, but I'm most active on my{" "}
-            <Link href="https://bsky.app/profile/osco.bsky.social">
-              <b>Bluesky</b>
+            <Link href="https://x.com/oscoDOTblog">
+              <b>Twitter (X)</b>
             </Link>{" "}
             account
           </p>
@@ -122,7 +122,7 @@ export default function Home({ allPostsData }) {
         {/* Collaborations */}
         <section className={utilStyles.headingMd}>
           {/* Stuff I'm Working On */}
-          <h4>Other stuff I'm working on...</h4>
+          <h4>Other Stuff I'm Working On...</h4>
           {COLLABORATIONS.map(({ name, desc, link, img }) => (
             <div key={name}>
               <p>

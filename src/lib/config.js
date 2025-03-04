@@ -1,28 +1,28 @@
 const COLLABORATIONS = [
   {
+    "name": "Osco's Stories",
+    "desc": "A blog updated with the fictional stories I'm working on",
+    "img": "/banners/stories-banner.jpg",
+    "link": "https://stories.osco.blog"
+  },
+  {
     "name": "SAO Menu",
     "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
     "img": "/banners/sao-menu.png",
     "link": "https://sao.atos.to/"
   },
   {
-    "name": "My Creative Writing Blog",
-    "desc": "A blog with th fictional stories I'm working on",
-    "img": "/banners/stories-banner.jpg",
-    "link": "https://stories.osco.blog"
-  },
-  {
     "name": "Clown Math University",
-    "desc": "A visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
+    "desc": "An upcoming visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
     "img": "/banners/cmu-banner.jpg",
     "link": "https://bsky.app/profile/cmu-vn.bsky.social"
   },
-  {
-    "name": "BackdropMP",
-    "desc": "Three-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
-    "img": "/banners/mp-banner.jpg",
-    "link": "https://www.tiktok.com/@backdropmp"
-  },
+  // {
+  //   "name": "BackdropMP",
+  //   "desc": "Three-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
+  //   "img": "/banners/mp-banner.jpg",
+  //   "link": "https://www.tiktok.com/@backdropmp"
+  // },
   // {
   //   "name": "Unspoken by Team Signcraft",
   //   "desc": "Learn American Sign Language (ASL) in mixed reality",
