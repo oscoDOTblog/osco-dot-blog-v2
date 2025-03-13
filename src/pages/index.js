@@ -119,24 +119,12 @@ export default function Home({ allPostsData }) {
           </p>
         </section>
 
-        {/* Collaborations */}
+        {/* Extra Links */}
         <section className={utilStyles.headingMd}>
-          {/* Stuff I'm Working On */}
-          <h4>Other Stuff I'm Working On...</h4>
-          {COLLABORATIONS.map(({ name, desc, link, img }) => (
-            <div key={name}>
-              <p>
-                <Link legacyBehavior href={link}>
-                  <a target="_blank" rel="noopener noreferrer">
-                    <b>{name}</b>
-                  </a>
-                </Link>{" "}
-                - {desc}
-              </p>
-            </div>
-          ))}
+        <Link href="/projects">I'm also working on some other stuff...</Link>
+        {` and `}
+        <Link href="/anime">I also like anime!</Link>
         </section>
-        <br />
 
         {/* Blog Posts */}
         <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
