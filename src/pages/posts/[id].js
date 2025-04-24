@@ -1,5 +1,6 @@
 // NextJS Imports
 import Head from 'next/head';
+import Link from 'next/link';
 
 // Component Imports
 import Date from '../../components/date';
@@ -7,7 +8,7 @@ import Layout from '../../components/layout';
 
 // Lib Imports
 import { EMBEDS } from '@/lib/embeds';
-import { getAllPostIds, getPostData } from '../../lib/posts';
+import { getAllPostIds, getPostData, getAdjacentPosts } from '../../lib/posts';
 
 // Styling Imports
 import utilStyles from '../../styles/utils.module.css';
@@ -21,18 +22,19 @@ export async function getStaticPaths() {
 }
 
 export async function getStaticProps({ params }) {
-  // Add the "await" keyword like this:
   const postData = await getPostData(params.id);
+  const { prevPost, nextPost } = getAdjacentPosts(params.id);
 
   return {
     props: {
       postData,
+      prevPost,
+      nextPost,
     },
   };
 }
 
-
-export default function Post({ postData }) {
+export default function Post({ postData, prevPost, nextPost }) {
   return (
     <Layout>
       {/* Page Head */}
@@ -51,6 +53,28 @@ export default function Post({ postData }) {
         )}
         <div dangerouslySetInnerHTML={{ __html: postData.contentHtml }} />
       </article>
+
+      {/* Navigation */}
+      <nav style={{ 
+        display: 'flex', 
+        justifyContent: 'space-between', 
+        alignItems: 'center', 
+        marginTop: '2rem', 
+        padding: '1rem 0',
+        borderTop: '1px solid #eaeaea'
+      }}>
+        {prevPost ? (
+          <Link href={`/posts/${prevPost.id}`}>← prev post</Link>
+        ) : (
+          <span style={{ visibility: 'hidden' }}>← prev post</span>
+        )}
+        <Link href="/">return home</Link>
+        {nextPost ? (
+          <Link href={`/posts/${nextPost.id}`}>next post →</Link>
+        ) : (
+          <span style={{ visibility: 'hidden' }}>next post →</span>
+        )}
+      </nav>
     </Layout>
   );
 }

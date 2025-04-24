@@ -82,5 +82,15 @@ export async function getPostData(id) {
   };
 }
 
+export function getAdjacentPosts(currentId) {
+  const posts = getSortedPostsData();
+  const currentIndex = posts.findIndex(post => post.id === currentId);
+  
+  return {
+    prevPost: currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null,
+    nextPost: currentIndex > 0 ? posts[currentIndex - 1] : null
+  };
+}
+
 
 
