@@ -1,16 +1,16 @@
 const COLLABORATIONS = [
-  {
-    "name": "Osco's Stories",
-    "desc": "A blog updated with the fictional stories I'm working on",
-    "img": "/banners/stories-banner.jpg",
-    "link": "https://stories.osco.blog"
-  },
-  {
-    "name": "SAO Menu",
-    "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
-    "img": "/banners/sao-menu.png",
-    "link": "https://sao.atos.to/"
-  },
+  // {
+  //   "name": "Osco's Stories",
+  //   "desc": "A blog updated with the fictional stories I'm working on",
+  //   "img": "/banners/stories-banner.jpg",
+  //   "link": "https://stories.osco.blog"
+  // },
+  // {
+  //   "name": "SAO Menu",
+  //   "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
+  //   "img": "/banners/sao-menu.png",
+  //   "link": "https://sao.atos.to/"
+  // },
   {
     "name": "Clown Math University",
     "desc": "An upcoming visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
