@@ -24,6 +24,7 @@ export default function Layout({ children, home }) {
     <div className={styles.container}>
       <Head>
         <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
           name="description"
           content="Learn how to build a personal website using Next.js"
@@ -46,6 +47,7 @@ export default function Layout({ children, home }) {
               className={utilStyles.borderCircle}
               height={144}
               width={144}
+              sizes="(max-width: 768px) 96px, 144px"
               alt=""
             />
             <h1 className={utilStyles.heading2Xl}>{name}</h1>
@@ -59,6 +61,7 @@ export default function Layout({ children, home }) {
                 className={utilStyles.borderCircle}
                 height={108}
                 width={108}
+                sizes="(max-width: 768px) 72px, 108px"
                 alt=""
               />
             </Link>
