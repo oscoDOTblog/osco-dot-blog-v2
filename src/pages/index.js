@@ -142,8 +142,9 @@ export default function Home({ allPostsData }) {
           </ul>
         </section>
 
-        <h4>Wanna stay in touch?</h4>
-        <NewsletterButton />
+        {/* Newsletter */}
+        {/* <h4>Wanna stay in touch?</h4>
+        <NewsletterButton /> */}
       </Layout>
     </div>
   );
