@@ -1,22 +1,4 @@
 const COLLABORATIONS = [
-  {
-    "name": "Osco's Stories",
-    "desc": "A blog updated with the fictional stories I'm working on",
-    "img": "/banners/stories-banner.jpg",
-    "link": "https://stories.osco.blog"
-  },
-  // {
-  //   "name": "SAO Menu",
-  //   "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js",
-  //   "img": "/banners/sao-menu.png",
-  //   "link": "https://sao.atos.to/"
-  // },
-  {
-    "name": "Clown Math University",
-    "desc": "An upcoming visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
-    "img": "/banners/cmu-banner.jpg",
-    "link": "https://bsky.app/profile/cmu-vn.bsky.social"
-  },
   // {
   //   "name": "BackdropMP",
   //   "desc": "Three-ish recovering anime addicts give unsolicited advice on men's problems (MP) in the backdrop of their minds",
@@ -24,10 +6,38 @@ const COLLABORATIONS = [
   //   "link": "https://www.tiktok.com/@backdropmp"
   // },
   // {
+  //   "name": "Clown Math University",
+  //   "desc": "An upcoming visual novel where you take the role of a new professor at a unusual university teaching cryptids how to integrate into human society",
+  //   "img": "/banners/cmu-banner.jpg",
+  //   "link": "https://bsky.app/profile/cmu-vn.bsky.social"
+  // },
+  // {
+  //   "name": "Osco's Stories",
+  //   "desc": "A blog updated with the fictional stories I'm working on",
+  //   "img": "/banners/stories-banner.jpg",
+  //   "link": "https://stories.osco.blog"
+  // },
+  {
+    "name": "swayDOTquest",
+    "desc": "Can technology make you a better dancer?",
+    "link": "https://sway.quest"
+  },
+  {
+    "name": "SAO Menu",
+    "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js (VR headset required)",
+    "img": "/banners/sao-menu.png",
+    "link": "https://sao.atos.to/"
+  },
+  // {
   //   "name": "Unspoken by Team Signcraft",
   //   "desc": "Learn American Sign Language (ASL) in mixed reality",
   //   "link": "https://github.com/RingoKam/unspoken"
   // },
+  {
+    "name": "Versus Blue",
+    "desc": "Battle your friends in increasingly ridiculous death battles using powerups you create!",
+    "link": "https://versus.blue"
+  },
 ]
 
 const MAIN_PROJECT = {
@@ -37,52 +47,76 @@ const MAIN_PROJECT = {
   "link": "https://sway.quest"
 }
 
+const NOTES = [
+  {
+    "name": "Sitted",
+    "desc": "Nices places to sit (and do remote work at)!",
+    "link": "/sitted"
+  },
+  {
+    "name": "Sway",
+    "desc": "Dance studios and crew workshops I've been to",
+    "link": "/sway"
+  },
+]
+
 const SITE_NAME = "Heyo, I'm Osco!"
-const SITE_TITLE = "I quit my corporate job to explore AI, VR, and Storytelling!"
+const SITE_TITLE = "I quit my corporate job to explore AI, XR, and Storytelling!"
 const SOCIALS = [
-  {
-    "name": "Email",
-    "desc": "osco+ohaiyo@osco.blog",
-    "link": "https://tutanota.com/"
-  },
-  {
-    "name": "Bluesky",
-    "desc": "osco",
-    "link": "https://bsky.app/profile/osco.bsky.social"
-  },
+  // {
+  //   "name": "Email",
+  //   "desc": "osco@tuta.com",
+  //   "link": "https://tutanota.com/"
+  // },
+  // {
+  //   "name": "Bluesky",
+  //   "desc": "osco",
+  //   "link": "https://bsky.app/profile/osco.bsky.social"
+  // },
   {   
     "name": "Instagram", 
-    "desc": "oscoDOTblog", 
+    "username": "oscoDOTblog", 
+    "desc": "Pretending to have an incredible life",
     "link": "https://www.instagram.com/oscodotblog/"
   },
   {   
     "name": "LunkedIn", 
-    "desc": "oscoDOTblog", 
+    "username": "oscoDOTblog", 
+    "desc": "I am pleased to announce that [REDACTED]",
     "link": "https://www.linkedin.com/in/oscodotblog/"
   },
-  {   
-    "name": "Mastodon", 
-    "desc": "@osco@mastodon.social", 
-    "link": "https://mastodon.social/@oscoDOTblog"
-  },
+  // {   
+  //   "name": "Mastodon", 
+  //   "username": "@osco@mastodon.social", 
+  //   "link": "https://mastodon.social/@oscoDOTblog"
+  // },
   // {   
   //   "name": "Odysee", 
   //   "desc": "@Osco", 
   //   "link": "https://odysee.com/@Osco:b"
   // },
   {   
+    "name": "TikTok", 
+    "username": "@oscoDOTblog", 
+    "desc": "Brainrot",
+    "link": "https://www.tiktok.com/@oscodotblog"
+  },
+  {   
     "name": "Threads", 
-    "desc": "@oscoDOTblog", 
+    "username": "@oscoDOTblog", 
+    "desc": "Close-to-unfiltered thoughts",
     "link": "https://www.threads.net/@oscoDOTblog"
   },
   {   
     "name": "Twitter", 
-    "desc": "oscoDOTblog", 
+    "username": "oscoDOTblog", 
+    "desc": "Arguing with Elon fanboys 24/7",
     "link": "https://twitter.com/oscoDOTblog"
   },
   {   
     "name": "YouTube", 
-    "desc": "@oscoDOTblog", 
+    "username": "@oscoDOTblog", 
+    "desc": "Catch the journey in progress",
     "link": "https://www.youtube.com/@oscoDOTblog"
   },
 ]
@@ -91,6 +125,7 @@ const TGC_LINK = "https://tgc.atos.to"
 export {
   COLLABORATIONS,
   MAIN_PROJECT,
+  NOTES,
   SITE_NAME,
   SITE_TITLE,
   SOCIALS,

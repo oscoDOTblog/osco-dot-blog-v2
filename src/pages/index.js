@@ -12,9 +12,10 @@ import FooterSocial from "@/components/FooterSocial";
 // Library Imports
 import {
   COLLABORATIONS,
-  MAIN_PROJECT,
+  // NOTES,
   SITE_NAME,
   SITE_TITLE,
+  SOCIALS,
 } from "../lib/config";
 import { getSortedPostsData } from "../lib/posts";
 
@@ -32,15 +33,6 @@ export async function getStaticProps() {
 }
 
 export default function Home({ allPostsData }) {
-  const ExternalLink = ({ name, url }) => {
-    return (
-      <Link legacyBehavior href={url}>
-        <a target="_blank" rel="noopener noreferrer">
-          {name}
-        </a>
-      </Link>
-    );
-  };
 
   return (
     <div>
@@ -63,10 +55,39 @@ export default function Home({ allPostsData }) {
           </center>
         </section>
 
-        {/* Projects */}
+
+        {/* Collaborations/Projects */}
+        <section className={utilStyles.headingMd}>
+          <h2 className={utilStyles.headingLg}>Stuff I'm Working On</h2>
+          {COLLABORATIONS.map(({name, desc, link}) => (
+            <p key={name}>
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a>
+              </Link> - {desc}
+            </p>
+          ))}
+        </section>
+
+        {/* Socials */}
+        <section className={utilStyles.headingMd}>
+          <h2 className={utilStyles.headingLg}>Socials</h2>
+          {SOCIALS.map(({name, username, desc, link}) => (
+            <p key={name}>
+              <Link legacyBehavior href={link}>
+                <a target="_blank" rel="noopener noreferrer">
+                  {name}
+                </a>
+              </Link> - {desc}
+            </p>
+          ))}
+        </section>
+
+        {/* Notes */}
         {/* <section className={utilStyles.headingMd}>
-          <h2>Projects - Stuff I'm Working On</h2>
-          {PROJECTS.map(({name, desc, link}) => (
+          <h2 className={utilStyles.headingLg}>Stuff I've Noted</h2>
+          {NOTES.map(({name, desc, link}) => (
             <p key={name}>
               <Link legacyBehavior href={link}>
                 <a target="_blank" rel="noopener noreferrer">
@@ -76,55 +97,6 @@ export default function Home({ allPostsData }) {
             </p>
           ))}
         </section> */}
-
-        {/* Intro */}
-        <section className={utilStyles.headingMd}>
-          <center>
-            <Link legacyBehavior href={MAIN_PROJECT["link"]}>
-              <a target="_blank" rel="noopener noreferrer">
-                <Image
-                  priority
-                  src={MAIN_PROJECT["img"]}
-                  className={utilStyles.borderCircle}
-                  height={200}
-                  width={200}
-                  alt=""
-                />
-              </a>
-            </Link>
-          </center>
-
-          <p>
-            I'm currently working on{" "}
-            <b>
-              <ExternalLink
-                name={MAIN_PROJECT["name"]}
-                url={MAIN_PROJECT["link"]}
-              />
-            </b>
-            , an app to teach you any dance at your own pace with mixed reality
-            and AI!
-          </p>
-
-          <p>
-            You can also visit my{" "}
-            <Link href="/socials">
-              <b>socials</b>
-            </Link>{" "}
-            to see what I'm up to, but I'm most active on my{" "}
-            <Link href="https://x.com/oscoDOTblog">
-              <b>Twitter (X)</b>
-            </Link>{" "}
-            account
-          </p>
-        </section>
-
-        {/* Extra Links */}
-        <section className={utilStyles.headingMd}>
-        <Link href="/projects">I'm also working on some other stuff...</Link>
-        {` and `}
-        <Link href="/anime">I also like anime!</Link>
-        </section>
 
         {/* Blog Posts */}
         <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>

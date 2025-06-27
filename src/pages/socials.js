@@ -25,13 +25,13 @@ const Socials = () => {
         </Head>
         <section className={utilStyles.headingMd}>
           <h2>{pageName}</h2>
-          {SOCIALS.map(({name, desc, link}) => (
+          {SOCIALS.map(({name, username, link}) => (
             <p key={name}>
               <Link legacyBehavior href={link}>
                 <a target="_blank" rel="noopener noreferrer">
                   {name}
                 </a> 
-              </Link> - {desc}
+              </Link> - {username}
             </p>
           ))}
         </section>
