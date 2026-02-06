@@ -1,12 +1,102 @@
 [
   {
-    "name": "Desk",
-    "notes": "IKEA, good condition",
-    "imageUrl": "/images/atos-osco2.png"
+    "name": "Kitchen Storage Cabinet",
+    "notes": "Wood cabinet used for dishes and kitchen items, functional condition",
+    "imageUrl": "/images/donate/IMG_4784.JPG"
   },
   {
-    "name": "Office Chair",
-    "notes": "Ergonomic, adjustable height",
-    "imageUrl": ""
+    "name": "Dining Table",
+    "notes": "Small dining table with stools, sturdy, good for compact spaces",
+    "imageUrl": "/images/donate/IMG_4785.JPG"
+  },
+  {
+    "name": "Pantry Shelf",
+    "notes": "Wood shelving unit used for food and appliances",
+    "imageUrl": "/images/donate/IMG_4786.JPG"
+  },
+  {
+    "name": "Rolling Storage Cart",
+    "notes": "White metal rolling cart with multiple shelves",
+    "imageUrl": "/images/donate/IMG_4787.JPG"
+  },
+  {
+    "name": "Twin Bed Frame",
+    "notes": "Wood twin-size bed frame, sturdy",
+    "imageUrl": "/images/donate/IMG_4788.JPG"
+  },
+  {
+    "name": "Twin Mattress",
+    "notes": "Twin mattress with topper, used",
+    "imageUrl": "/images/donate/IMG_4789.JPG"
+  },
+  {
+    "name": "Bar Stool",
+    "notes": "Adjustable height bar stool with footrest",
+    "imageUrl": "/images/donate/IMG_4790.JPG"
+  },
+  {
+    "name": "Wooden Chair",
+    "notes": "Wood chair with padded seat",
+    "imageUrl": "/images/donate/IMG_4791.JPG"
+  },
+  {
+    "name": "Metal Side Table",
+    "notes": "Small metal shelf table, good as nightstand or storage",
+    "imageUrl": "/images/donate/IMG_4792.JPG"
+  },
+  {
+    "name": "Small Wooden Table",
+    "notes": "Compact wooden side table",
+    "imageUrl": "/images/donate/IMG_4793.JPG"
+  },
+  {
+    "name": "Wooden Dresser",
+    "notes": "Tall wooden dresser with multiple drawers, shows wear but usable",
+    "imageUrl": "/images/donate/IMG_4794.JPG"
+  },
+  {
+    "name": "Bookshelf",
+    "notes": "Black bookshelf with multiple shelves",
+    "imageUrl": "/images/donate/IMG_4795.JPG"
+  },
+  {
+    "name": "Children's Dresser",
+    "notes": "White and blue dresser with drawers, kid-friendly size",
+    "imageUrl": "/images/donate/IMG_4796.JPG"
+  },
+  {
+    "name": "TV Stand",
+    "notes": "Low wooden TV stand with storage drawers",
+    "imageUrl": "/images/donate/IMG_4797.JPG"
+  },
+  {
+    "name": "Media Console",
+    "notes": "Black media console with open shelving",
+    "imageUrl": "/images/donate/IMG_4798.JPG"
+  },
+  {
+    "name": "Filing Cabinet",
+    "notes": "Small white two-drawer cabinet",
+    "imageUrl": "/images/donate/IMG_4799.JPG"
+  },
+  {
+    "name": "Chair",
+    "notes": "Blue wooden chair, shows visible wear",
+    "imageUrl": "/images/donate/IMG_4800.JPG"
+  },
+  {
+    "name": "Side Table",
+    "notes": "Small metal side table, lightweight",
+    "imageUrl": "/images/donate/IMG_4801.JPG"
+  },
+  {
+    "name": "Nightstand",
+    "notes": "Wooden nightstand with drawer and lower storage",
+    "imageUrl": "/images/donate/IMG_4802.JPG"
+  },
+  {
+    "name": "Glass Table",
+    "notes": "Glass-top table with metal legs, modern style",
+    "imageUrl": "/images/donate/IMG_4803.JPG"
   }
 ]
