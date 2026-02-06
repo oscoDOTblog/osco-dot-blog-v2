@@ -26,6 +26,38 @@ export default function Donate({ donateItems }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState('');
+  const [expandedItemIndex, setExpandedItemIndex] = useState(null);
+  const [selectedIndices, setSelectedIndices] = useState(new Set());
+
+  const expandedItem = expandedItemIndex != null ? donateItems[expandedItemIndex] : null;
+
+  const toggleItemSelection = (index) => {
+    setSelectedIndices((prev) => {
+      const next = new Set(prev);
+      if (next.has(index)) {
+        next.delete(index);
+      } else {
+        next.add(index);
+      }
+      return next;
+    });
+  };
+
+  const getItemLabel = (item, index) => `#${index + 1} ${item.name}`;
+
+  React.useEffect(() => {
+    const names = Array.from(selectedIndices)
+      .sort((a, b) => a - b)
+      .map((i) => getItemLabel(donateItems[i], i))
+      .join(', ');
+    setFormData((prev) => ({ ...prev, desiredItems: names }));
+  }, [selectedIndices, donateItems]);
+
+  const closeLightbox = () => setExpandedItemIndex(null);
+
+  const handleBackdropClick = (e) => {
+    if (e.target === e.currentTarget) closeLightbox();
+  };
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -49,6 +81,7 @@ export default function Donate({ donateItems }) {
       if (response.ok) {
         setIsSubmitted(true);
         setFormData({ name: '', phone: '', desiredItems: '' });
+        setSelectedIndices(new Set());
         setTimeout(() => setIsSubmitted(false), 5000);
       } else {
         setError(data.error || 'Something went wrong. Please try again.');
@@ -60,6 +93,15 @@ export default function Donate({ donateItems }) {
     }
   };
 
+  React.useEffect(() => {
+    if (expandedItemIndex == null) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [expandedItemIndex]);
+
   return (
     <div>
       <Layout>
@@ -69,7 +111,9 @@ export default function Donate({ donateItems }) {
         <section className={utilStyles.headingMd}>
           <h2 className={utilStyles.headingLg}>{PAGE_TITLE}</h2>
           <p className={utilStyles.lightText}>
-            Items available for donation. Use the form at the bottom to tell us your name, phone, and which items you want.
+            Items available for donation.<br/><br/>
+            Use the form at the bottom to let me know your name, phone #, and which items you want.<br/><br/>
+            Will have to provide your own transportation and tools to (possibly disassemble and) pick up the items, but happy to help move things from the 2nd floor to your car.
           </p>
 
           <div className={utilStyles.projectGrid}>
@@ -79,24 +123,77 @@ export default function Donate({ donateItems }) {
               donateItems.map((item, index) => (
                 <div key={index} className={utilStyles.projectCard}>
                   {item.imageUrl ? (
-                    <div className={utilStyles.imageWrapper}>
-                      <Image
-                        src={item.imageUrl}
-                        alt={item.name}
-                        width={300}
-                        height={200}
-                        layout="responsive"
-                      />
-                    </div>
+                    <button
+                      type="button"
+                      className={donateStyles.imageThumb}
+                      onClick={() => setExpandedItemIndex(index)}
+                      aria-label={`View larger image of ${getItemLabel(item, index)}`}
+                    >
+                      <div className={utilStyles.imageWrapper}>
+                        <Image
+                          src={item.imageUrl}
+                          alt={getItemLabel(item, index)}
+                          width={300}
+                          height={200}
+                          layout="responsive"
+                        />
+                      </div>
+                    </button>
                   ) : (
                     <div className={donateStyles.imagePlaceholder}>No image</div>
                   )}
-                  <h3>{item.name}</h3>
+                  <h3>{getItemLabel(item, index)}</h3>
                   {item.notes && <p className={utilStyles.lightText}>{item.notes}</p>}
+                  <label className={donateStyles.itemSelect}>
+                    <input
+                      type="checkbox"
+                      checked={selectedIndices.has(index)}
+                      onChange={() => toggleItemSelection(index)}
+                      className={donateStyles.itemCheckbox}
+                      aria-label={`Select ${getItemLabel(item, index)}`}
+                      />
+                    <span className={donateStyles.itemSelectLabel}>I want this</span>
+                  </label>
                 </div>
               ))
             )}
           </div>
+
+          {expandedItem && expandedItem.imageUrl && (
+            <div
+              className={donateStyles.lightboxBackdrop}
+              onClick={handleBackdropClick}
+              role="dialog"
+              aria-modal="true"
+              aria-label="Enlarged image"
+            >
+              <div className={donateStyles.lightboxContent} onClick={(e) => e.stopPropagation()}>
+                <button
+                  type="button"
+                  className={donateStyles.lightboxClose}
+                  onClick={closeLightbox}
+                  aria-label="Close"
+                >
+                  ×
+                </button>
+                <div className={donateStyles.lightboxImageWrap}>
+                  <Image
+                    src={expandedItem.imageUrl}
+                    alt={expandedItem.name}
+                    width={1200}
+                    height={800}
+                    layout="responsive"
+                  />
+                </div>
+                <div className={donateStyles.lightboxCaption}>
+                  <div className={donateStyles.lightboxCaptionName}>{expandedItem.name}</div>
+                  {expandedItem.notes && (
+                    <div className={donateStyles.lightboxCaptionNotes}>{expandedItem.notes}</div>
+                  )}
+                </div>
+              </div>
+            </div>
+          )}
 
           <section className={donateStyles.formSection}>
             <h3 className={donateStyles.formTitle}>Request items</h3>

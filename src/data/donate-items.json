@@ -5,8 +5,8 @@
     "imageUrl": "/images/donate/IMG_4784.JPG"
   },
   {
-    "name": "Dining Table",
-    "notes": "Small dining table with stools, sturdy, good for compact spaces",
+    "name": "Dining Table + 2 Chairs",
+    "notes": "Small dining table with chairs, sturdy, good for compact spaces",
     "imageUrl": "/images/donate/IMG_4785.JPG"
   },
   {
@@ -20,14 +20,14 @@
     "imageUrl": "/images/donate/IMG_4787.JPG"
   },
   {
-    "name": "Twin Bed Frame",
-    "notes": "Wood twin-size bed frame, sturdy",
+    "name": "Twin Bed Frame - 1",
+    "notes": "Wood twin-size bed frame, sturdy. Can be connected to the other Twin Bed Frame to make a bunk bed.",
     "imageUrl": "/images/donate/IMG_4788.JPG"
   },
   {
-    "name": "Twin Mattress",
-    "notes": "Twin mattress with topper, used",
-    "imageUrl": "/images/donate/IMG_4789.JPG"
+    "name": "Twin Bed Frame - 2",
+    "notes": "Wood twin-size bed frame, sturdy. Can be connected to the other Twin Bed Frame to make a bunk bed.",
+    "imageUrl": "/images/donate/IMG_4788.JPG"
   },
   {
     "name": "Bar Stool",
@@ -65,22 +65,27 @@
     "imageUrl": "/images/donate/IMG_4796.JPG"
   },
   {
-    "name": "TV Stand",
-    "notes": "Low wooden TV stand with storage drawers",
+    "name": "Coffee Table (Top)",
+    "notes": "Low wooden coffee table",
     "imageUrl": "/images/donate/IMG_4797.JPG"
   },
   {
-    "name": "Media Console",
+    "name": "Storage Drawers (Bottom)",
+    "notes": "Wooden storage drawers",
+    "imageUrl": "/images/donate/IMG_4797.JPG"
+  },
+  {
+    "name": "TV Stand",
     "notes": "Black media console with open shelving",
     "imageUrl": "/images/donate/IMG_4798.JPG"
   },
   {
-    "name": "Filing Cabinet",
-    "notes": "Small white two-drawer cabinet",
+    "name": "White Cabinet",
+    "notes": "Small white three-drawer cabinet",
     "imageUrl": "/images/donate/IMG_4799.JPG"
   },
   {
-    "name": "Chair",
+    "name": "BlueChair",
     "notes": "Blue wooden chair, shows visible wear",
     "imageUrl": "/images/donate/IMG_4800.JPG"
   },
@@ -91,7 +96,7 @@
   },
   {
     "name": "Nightstand",
-    "notes": "Wooden nightstand with drawer and lower storage",
+    "notes": "Wooden nightstand with drawer and lower storage, damaged top knob",
     "imageUrl": "/images/donate/IMG_4802.JPG"
   },
   {
