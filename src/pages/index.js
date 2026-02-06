@@ -56,6 +56,13 @@ export default function Home({ allPostsData }) {
         </section>
 
 
+        {/* Donate / Free stuff */}
+        <section className={utilStyles.headingMd}>
+          <p>
+            <Link href="/donate">Donate / Free stuff</Link> — furniture and items available for donation.
+          </p>
+        </section>
+
         {/* Collaborations/Projects */}
         <section className={utilStyles.headingMd}>
           <h2 className={utilStyles.headingLg}>Stuff I'm Working On</h2>
