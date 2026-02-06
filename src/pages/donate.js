@@ -28,8 +28,13 @@ export default function Donate({ donateItems }) {
   const [error, setError] = useState('');
   const [expandedItemIndex, setExpandedItemIndex] = useState(null);
   const [selectedIndices, setSelectedIndices] = useState(new Set());
+  const [loadedImageIndices, setLoadedImageIndices] = useState(new Set());
 
   const expandedItem = expandedItemIndex != null ? donateItems[expandedItemIndex] : null;
+
+  const markImageLoaded = (index) => {
+    setLoadedImageIndices((prev) => new Set(prev).add(index));
+  };
 
   const toggleItemSelection = (index) => {
     setSelectedIndices((prev) => {
@@ -129,14 +134,22 @@ export default function Donate({ donateItems }) {
                       onClick={() => setExpandedItemIndex(index)}
                       aria-label={`View larger image of ${getItemLabel(item, index)}`}
                     >
-                      <div className={utilStyles.imageWrapper}>
-                        <Image
-                          src={item.imageUrl}
-                          alt={getItemLabel(item, index)}
-                          width={300}
-                          height={200}
-                          layout="responsive"
-                        />
+                      <div className={donateStyles.imageThumbWrap}>
+                        {!loadedImageIndices.has(index) && (
+                          <div className={donateStyles.imageLoadingOverlay} aria-hidden="true">
+                            <span className={donateStyles.imageLoadingSpinner} />
+                          </div>
+                        )}
+                        <div className={utilStyles.imageWrapper}>
+                          <Image
+                            src={item.imageUrl}
+                            alt={getItemLabel(item, index)}
+                            width={300}
+                            height={200}
+                            layout="responsive"
+                            onLoad={() => markImageLoaded(index)}
+                          />
+                        </div>
                       </div>
                     </button>
                   ) : (
