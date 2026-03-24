@@ -1,0 +1,206 @@
+{
+  "generic": [
+    {
+      "common": "How's work been?",
+      "better": "What part of your work has been surprisingly energizing lately?"
+    },
+    {
+      "common": "What do you do for fun?",
+      "better": "What's something you've been obsessing over recently?"
+    },
+    {
+      "common": "How did you get into that?",
+      "better": "What was the moment you realized you actually cared about this?"
+    },
+    {
+      "common": "What motivates you?",
+      "better": "What problem in the world actually makes you angry enough to work on it?"
+    },
+    {
+      "common": "Where do you see yourself in five years?",
+      "better": "What kind of life would make you excited to wake up every morning?"
+    },
+    {
+      "common": "What was the hardest part of your journey?",
+      "better": "Was there a moment where you almost quit?"
+    },
+    {
+      "common": "What inspired you to start?",
+      "better": "Who or what quietly influenced you more than people realize?"
+    },
+    {
+      "common": "What's the best advice you've gotten?",
+      "better": "What advice sounded wrong at first but turned out to be true?"
+    },
+    {
+      "common": "What do you think about success?",
+      "better": "What does success look like for you on a random Tuesday?"
+    },
+    {
+      "common": "What's your biggest accomplishment?",
+      "better": "What's something small you did that you're secretly proud of?"
+    },
+    {
+      "common": "What are your hobbies?",
+      "better": "What activity makes you completely forget to check your phone?"
+    },
+    {
+      "common": "What kind of music do you like?",
+      "better": "What song instantly takes you back to a specific memory?"
+    },
+    {
+      "common": "What's your favorite place to travel?",
+      "better": "Where did you travel that changed how you see the world?"
+    },
+    {
+      "common": "What are you working on right now?",
+      "better": "What problem has been living in your head lately?"
+    },
+    {
+      "common": "What's a mistake you made?",
+      "better": "What mistake taught you something you still use today?"
+    },
+    {
+      "common": "What keeps you busy these days?",
+      "better": "What's been taking up most of your mental bandwidth lately?"
+    },
+    {
+      "common": "What are your goals?",
+      "better": "What are you quietly trying to get better at right now?"
+    },
+    {
+      "common": "What's something you're proud of?",
+      "better": "What's something you did recently that felt like leveling up?"
+    },
+    {
+      "common": "What challenges are you facing?",
+      "better": "What's something you're currently figuring out the hard way?"
+    },
+    {
+      "common": "What did you learn this year?",
+      "better": "What belief did you change your mind about this year?"
+    },
+    {
+      "common": "What's something people misunderstand about you?",
+      "better": "What's a side of you that most people never see?"
+    },
+    {
+      "common": "What are you passionate about?",
+      "better": "What topic could you talk about for two hours without preparation?"
+    },
+    {
+      "common": "Who influenced you growing up?",
+      "better": "Who shaped the way you think more than they probably realize?"
+    },
+    {
+      "common": "What's something interesting about your field?",
+      "better": "What's something outsiders completely misunderstand about your field?"
+    },
+    {
+      "common": "What's been the highlight of your week?",
+      "better": "What was the most unexpectedly good moment you had this week?"
+    }
+  ],
+  "dancer": [
+    {
+      "common": "How long have you been dancing?",
+      "better": "What got you into dance in the first place?"
+    },
+    {
+      "common": "What styles do you dance?",
+      "better": "What style feels the most like \"home\" for you right now?"
+    },
+    {
+      "common": "Do you take a lot of classes?",
+      "better": "Whose classes have been hitting for you lately?"
+    },
+    {
+      "common": "Where do you usually train?",
+      "better": "What spots around here have the best sessions?"
+    },
+    {
+      "common": "Are you a battler or choreographer?",
+      "better": "What kind of dance environment do you feel most alive in — battles, sessions, or stage?"
+    },
+    {
+      "common": "What got you into this style?",
+      "better": "Who was the first dancer that made you think \"I want to move like that\"?"
+    },
+    {
+      "common": "Are you from around here?",
+      "better": "What's the dance scene like where you started?"
+    },
+    {
+      "common": "Do you go to jams?",
+      "better": "What's a jam or event that really changed your perspective?"
+    },
+    {
+      "common": "Do you freestyle a lot?",
+      "better": "What kind of music makes your freestyle unlock immediately?"
+    },
+    {
+      "common": "What are you working on right now?",
+      "better": "What move or concept has been living in your head lately?"
+    },
+    {
+      "common": "Do you compete?",
+      "better": "What's the most intense battle you've been in?"
+    },
+    {
+      "common": "Do you practice a lot?",
+      "better": "What does a good practice session look like for you?"
+    },
+    {
+      "common": "Who inspires you?",
+      "better": "Which dancers are currently blowing your mind?"
+    },
+    {
+      "common": "What music do you dance to?",
+      "better": "What song could you dance to for 30 minutes straight?"
+    },
+    {
+      "common": "Are you trying to get better at anything?",
+      "better": "What's the hardest thing you're trying to improve right now?"
+    },
+    {
+      "common": "Do you teach?",
+      "better": "What's something teaching has taught you about your own dancing?"
+    },
+    {
+      "common": "Do you choreograph?",
+      "better": "How do ideas usually show up when you're creating?"
+    },
+    {
+      "common": "How did you learn your foundation?",
+      "better": "Who taught you the fundamentals that shaped your style?"
+    },
+    {
+      "common": "What kind of dancer are you?",
+      "better": "What do you want people to feel when they watch you dance?"
+    },
+    {
+      "common": "Do you go to sessions?",
+      "better": "What's the best session you've been to recently?"
+    },
+    {
+      "common": "Do you dance other styles?",
+      "better": "What style outside your main one influences you the most?"
+    },
+    {
+      "common": "What do you like about dance?",
+      "better": "What keeps you coming back even when training gets frustrating?"
+    },
+    {
+      "common": "Do you perform?",
+      "better": "What performance or moment on stage sticks with you the most?"
+    },
+    {
+      "common": "Are you trying to go pro?",
+      "better": "Where do you want dance to take you eventually?"
+    },
+    {
+      "common": "What's your dance goal?",
+      "better": "If your dancing leveled up massively this year, what would change?"
+    }
+  ]
+}

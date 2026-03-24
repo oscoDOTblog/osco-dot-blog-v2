@@ -54,13 +54,14 @@ export default function Home({ allPostsData }) {
             </h3>
           </center>
         </section>
-
-
-        {/* Donate / Free stuff */}
         <section className={utilStyles.headingMd}>
-          <p>
-            <Link href="/donate">Donate / Free stuff</Link> — furniture and items available for donation.
-          </p>
+          <h2 className={utilStyles.headingLg}>Random Stuff You Might Like</h2>
+          {/* Better questions flashcards */}
+          <section className={utilStyles.headingMd}>
+            <p>
+              <Link href="/better-questions">Better Questions</Link> — break the ice with potential homies using fun conversation prompts.
+            </p>
+          </section>
         </section>
 
         {/* Collaborations/Projects */}
