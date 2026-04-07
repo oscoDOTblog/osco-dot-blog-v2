@@ -82,15 +82,31 @@ export default function Home({ allPostsData }) {
         {/* Collaborations/Projects */}
         <section className={utilStyles.headingMd}>
           <h2 className={utilStyles.headingLg}>Other Stuff I Dabble In</h2>
-          {COLLABORATIONS.map(({name, desc, link}) => (
-            <p key={name}>
-              <Link legacyBehavior href={link}>
-                <a target="_blank" rel="noopener noreferrer">
-                  {name}
-                </a>
-              </Link> - {desc}
-            </p>
-          ))}
+          <div className={utilStyles.projectGrid}>
+            {COLLABORATIONS.map((project) => (
+              <a
+                href={project.link}
+                key={project.name}
+                className={utilStyles.projectCard}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {project.img && (
+                  <div className={utilStyles.imageWrapper}>
+                    <Image
+                      src={project.img}
+                      alt={project.name}
+                      width={300}
+                      height={200}
+                      layout="responsive"
+                    />
+                  </div>
+                )}
+                <h3>{project.name}</h3>
+                <p>{project.desc}</p>
+              </a>
+            ))}
+          </div>
         </section>
 
         {/* Socials */}

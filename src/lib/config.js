@@ -14,7 +14,7 @@ const COLLABORATIONS = [
   {
     "name": "The Grand Challenge", 
     "desc": "Small light novel I was working on about about a mysterious VR app that's a bit too realistic...",
-    "img": "/banners/tgc-banner.jpg",
+    "img": "/banners/stories-banner.jpg",
     "link": "https://v1.osco.blog/blog/the-grand-challenge/"
   },
   {
@@ -28,12 +28,12 @@ const COLLABORATIONS = [
   //   "desc": "Can technology make you a better dancer?",
   //   "link": "https://sway.quest"
   // },
-  // {
-  //   "name": "SAO Menu",
-  //   "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js (VR headset required)",
-  //   "img": "/banners/sao-menu.png",
-  //   "link": "https://sao.atos.to/"
-  // },
+  {
+    "name": "SAO Menu",
+    "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js (VR headset required)",
+    "img": "/banners/sao-menu.png",
+    "link": "https://sao.atos.to/"
+  },
   // {
   //   "name": "Unspoken by Team Signcraft",
   //   "desc": "Learn American Sign Language (ASL) in mixed reality",
