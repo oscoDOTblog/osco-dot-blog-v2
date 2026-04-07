@@ -54,6 +54,21 @@ export default function Home({ allPostsData }) {
             </h3>
           </center>
         </section>
+
+        {/* Current Status */}
+        <section className={utilStyles.headingMd}>
+          <p>
+            I moved to SF to be a founder...
+            <br/>
+            <br/>
+            But stayed in Oakland to be a street dancer!
+          </p>
+          <p>
+            You can check out my current progress at <a href="https://sway.quest">Sway Quest</a>
+          </p>
+        </section>
+
+        {/* Random Stuff You Might Like */}
         <section className={utilStyles.headingMd}>
           <h2 className={utilStyles.headingLg}>Random Stuff You Might Like</h2>
           {/* Better questions flashcards */}
@@ -66,7 +81,7 @@ export default function Home({ allPostsData }) {
 
         {/* Collaborations/Projects */}
         <section className={utilStyles.headingMd}>
-          <h2 className={utilStyles.headingLg}>Stuff I'm Working On</h2>
+          <h2 className={utilStyles.headingLg}>Other Stuff I Dabble In</h2>
           {COLLABORATIONS.map(({name, desc, link}) => (
             <p key={name}>
               <Link legacyBehavior href={link}>
@@ -79,7 +94,7 @@ export default function Home({ allPostsData }) {
         </section>
 
         {/* Socials */}
-        <section className={utilStyles.headingMd}>
+        {/* <section className={utilStyles.headingMd}>
           <h2 className={utilStyles.headingLg}>Socials</h2>
           {SOCIALS.map(({name, username, desc, link}) => (
             <p key={name}>
@@ -90,7 +105,7 @@ export default function Home({ allPostsData }) {
               </Link> - {desc}
             </p>
           ))}
-        </section>
+        </section> */}
 
         {/* Notes */}
         {/* <section className={utilStyles.headingMd}>

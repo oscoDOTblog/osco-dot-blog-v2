@@ -11,33 +11,39 @@ const COLLABORATIONS = [
   //   "img": "/banners/cmu-banner.jpg",
   //   "link": "https://bsky.app/profile/cmu-vn.bsky.social"
   // },
+  {
+    "name": "The Grand Challenge", 
+    "desc": "Small light novel I was working on about about a mysterious VR app that's a bit too realistic...",
+    "img": "/banners/tgc-banner.jpg",
+    "link": "https://v1.osco.blog/blog/the-grand-challenge/"
+  },
+  {
+    "name": "Osco's Stories",
+    "desc": "Old blog with lots of short stories I wrote during that one global pandemic",
+    "img": "/banners/stories-banner.jpg",
+    "link": "https://stories.osco.blog/blog/archive/"
+  },
   // {
-  //   "name": "Osco's Stories",
-  //   "desc": "A blog updated with the fictional stories I'm working on",
-  //   "img": "/banners/stories-banner.jpg",
-  //   "link": "https://stories.osco.blog"
+  //   "name": "swayDOTquest",
+  //   "desc": "Can technology make you a better dancer?",
+  //   "link": "https://sway.quest"
   // },
-  {
-    "name": "swayDOTquest",
-    "desc": "Can technology make you a better dancer?",
-    "link": "https://sway.quest"
-  },
-  {
-    "name": "SAO Menu",
-    "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js (VR headset required)",
-    "img": "/banners/sao-menu.png",
-    "link": "https://sao.atos.to/"
-  },
+  // {
+  //   "name": "SAO Menu",
+  //   "desc": "A fun demo of the iconic Sword Art Online menu in VR, created with Three.js (VR headset required)",
+  //   "img": "/banners/sao-menu.png",
+  //   "link": "https://sao.atos.to/"
+  // },
   // {
   //   "name": "Unspoken by Team Signcraft",
   //   "desc": "Learn American Sign Language (ASL) in mixed reality",
   //   "link": "https://github.com/RingoKam/unspoken"
   // },
-  {
-    "name": "Versus Blue",
-    "desc": "Battle your friends in increasingly ridiculous death battles using powerups you create!",
-    "link": "https://versus.blue"
-  },
+  // {
+  //   "name": "Versus Blue",
+  //   "desc": "Battle your friends in increasingly ridiculous death battles using powerups you create!",
+  //   "link": "https://versus.blue"
+  // },
 ]
 
 const MAIN_PROJECT = {
@@ -61,7 +67,8 @@ const NOTES = [
 ]
 
 const SITE_NAME = "Heyo, I'm Osco!"
-const SITE_TITLE = "I quit my corporate job to explore AI, XR, and Storytelling!"
+const SITE_TITLE = ""
+// const SITE_TITLE = "I quit my corporate job to explore AI, XR, and Storytelling!"
 const SOCIALS = [
   // {
   //   "name": "Email",
