@@ -48,11 +48,18 @@ const COLLABORATIONS = [
 
 const RATH = [
   {
+    "name": "Navidrome",
+    "desc": "Music Server",
+    "img": "/banners/stories-banner.jpg",
+    "link": "http://rath.local/apps/migrated/navidrome"
+  },
+  {
     "name": "Playlist2Album",
     "desc": "Rise against the tyranny of YouTube playlists",
     "img": "/banners/stories-banner.jpg",
     "link": "http://rath.local:8546/"
   },
+
 ]
 
 const MAIN_PROJECT = {
