@@ -48,7 +48,7 @@ const COLLABORATIONS = [
 
 const RATH = [
   {
-    "name": "Navidrome",
+    "name": "Navidrome (Jellyfin)",
     "desc": "Music Server",
     "img": "/banners/stories-banner.jpg",
     "link": "http://rath.local/apps/migrated/navidrome"
