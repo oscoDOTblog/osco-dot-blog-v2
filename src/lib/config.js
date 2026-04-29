@@ -46,6 +46,15 @@ const COLLABORATIONS = [
   // },
 ]
 
+const RATH = [
+  {
+    "name": "Playlist2Album",
+    "desc": "Rise against the tyranny of YouTube playlists",
+    "img": "/banners/stories-banner.jpg",
+    "link": "http://rath.local:8546/"
+  },
+]
+
 const MAIN_PROJECT = {
   "name": "Sway XR",
   "desc": "An app to teach you any dance at your own pace with mixed reality and AI",
@@ -131,6 +140,7 @@ const TGC_LINK = "https://tgc.atos.to"
 
 export {
   COLLABORATIONS,
+  RATH,
   MAIN_PROJECT,
   NOTES,
   SITE_NAME,
