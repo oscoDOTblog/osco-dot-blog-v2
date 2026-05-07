@@ -9,7 +9,7 @@ import { bgWrap } from '../styles/bg.module.css';
 const name = SITE_NAME;
 export const siteTitle = SITE_TITLE;
 
-export default function Layout({ children, home }) {
+export default function Layout({ children, home, wide }) {
   return (
     <div>
     <div className={bgWrap}>
@@ -21,7 +21,7 @@ export default function Layout({ children, home }) {
         quality={100}
       />
     </div>
-    <div className={styles.container}>
+    <div className={`${styles.container} ${wide ? styles.wideContainer : ''}`}>
       <Head>
         <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

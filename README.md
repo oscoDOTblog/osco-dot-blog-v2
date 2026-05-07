@@ -33,6 +33,20 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+### Dance notes
+
+Set these environment variables to enable the dance notes admin and rendering pages:
+
+```bash
+MONGODB_URI="mongodb+srv://..."
+MONGODB_DB="Osco"
+MONGODB_COLLECTION_DANCENOTES="DanceNotes"
+ARGO_PASSWORD="choose-a-password"
+```
+
+Admin CRUD lives at `/argo`. Public notes live at `/notes` and `/notes/dance`.
+Dance note bodies can be written in Markdown and are rendered as HTML on `/notes/dance`.
+
 You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
 
 [API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.

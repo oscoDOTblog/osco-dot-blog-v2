@@ -76,6 +76,9 @@ export default function Home({ allPostsData }) {
             <p>
               <Link href="/better-questions">Better Questions</Link> — break the ice with potential homies using fun conversation prompts.
             </p>
+            <p>
+              <Link href="/notes">Notes</Link> — collected notes and references, starting with dance.
+            </p>
           </section>
         </section>
 
