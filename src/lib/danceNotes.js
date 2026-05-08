@@ -27,7 +27,10 @@ function splitTags(value) {
 
 export function isAdminRequest(req) {
   const password = process.env.ARGO_PASSWORD;
-  const providedPassword = req.headers['x-admin-password'];
+  const providedPassword =
+    typeof req.headers?.get === 'function'
+      ? req.headers.get('x-admin-password')
+      : req.headers?.['x-admin-password'];
 
   return Boolean(password && providedPassword && providedPassword === password);
 }
