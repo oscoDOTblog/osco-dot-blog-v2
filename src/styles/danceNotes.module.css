@@ -175,6 +175,33 @@
   margin-bottom: 1rem;
 }
 
+.confirmOverlay {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 1rem;
+  position: fixed;
+  z-index: 20;
+}
+
+.confirmModal {
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  max-width: 28rem;
+  padding: 1.25rem;
+  width: 100%;
+}
+
+.confirmMessage {
+  color: #444;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+
 .spinner {
   animation: spin 0.8s linear infinite;
   border: 2px solid rgba(255, 255, 255, 0.45);

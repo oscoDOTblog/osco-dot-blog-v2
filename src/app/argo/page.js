@@ -33,6 +33,8 @@ export default function ArgoAdmin() {
   const [isEditorOpen, setIsEditorOpen] = useState(false);
   const [isLoadingNotes, setIsLoadingNotes] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [isDeleteConfirmOpen, setIsDeleteConfirmOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
@@ -123,9 +125,23 @@ export default function ArgoAdmin() {
 
   function closeEditor() {
     setIsEditorOpen(false);
+    setIsDeleteConfirmOpen(false);
     setSelectedId(null);
     setForm(emptyNote);
     setError('');
+  }
+
+  function openDeleteConfirm() {
+    setIsDeleteConfirmOpen(true);
+    setError('');
+  }
+
+  function closeDeleteConfirm() {
+    if (isDeleting) {
+      return;
+    }
+
+    setIsDeleteConfirmOpen(false);
   }
 
   async function saveNote(event) {
@@ -165,12 +181,13 @@ export default function ArgoAdmin() {
   }
 
   async function deleteSelectedNote() {
-    if (!selectedId) {
+    if (!selectedId || isDeleting) {
       return;
     }
 
     setMessage('');
     setError('');
+    setIsDeleting(true);
 
     try {
       const response = await fetch(`/api/dance-notes/${selectedId}`, {
@@ -185,11 +202,14 @@ export default function ArgoAdmin() {
         throw new Error(data.error || 'Could not delete note.');
       }
 
+      setIsDeleteConfirmOpen(false);
       closeEditor();
       setMessage('Deleted.');
       await loadNotes();
     } catch (deleteError) {
       setError(deleteError.message);
+    } finally {
+      setIsDeleting(false);
     }
   }
 
@@ -332,8 +352,8 @@ export default function ArgoAdmin() {
                   {selectedId && (
                     <button
                       className={styles.dangerButton}
-                      disabled={isSaving}
-                      onClick={deleteSelectedNote}
+                      disabled={isSaving || isDeleting}
+                      onClick={openDeleteConfirm}
                       type="button"
                     >
                       <Trash2 aria-hidden="true" size={16} /> Delete
@@ -350,6 +370,52 @@ export default function ArgoAdmin() {
                 </div>
               </form>
               {error && <p className={styles.error}>{error}</p>}
+            </section>
+          </div>
+        )}
+
+        {isDeleteConfirmOpen && (
+          <div className={styles.confirmOverlay}>
+            <section
+              aria-labelledby="delete-confirm-title"
+              className={styles.confirmModal}
+              role="alertdialog"
+              aria-modal="true"
+            >
+              <h2 className={styles.noteTitle} id="delete-confirm-title">
+                Delete note?
+              </h2>
+              <p className={styles.confirmMessage}>
+                {form.title
+                  ? `“${form.title}” will be permanently deleted. This cannot be undone.`
+                  : 'This note will be permanently deleted. This cannot be undone.'}
+              </p>
+              <div className={styles.buttonRow}>
+                <button
+                  className={styles.dangerButton}
+                  disabled={isDeleting}
+                  onClick={deleteSelectedNote}
+                  type="button"
+                >
+                  {isDeleting ? (
+                    <>
+                      <span className={styles.darkSpinner} aria-hidden="true" /> Deleting
+                    </>
+                  ) : (
+                    <>
+                      <Trash2 aria-hidden="true" size={16} /> Delete
+                    </>
+                  )}
+                </button>
+                <button
+                  className={styles.secondaryButton}
+                  disabled={isDeleting}
+                  onClick={closeDeleteConfirm}
+                  type="button"
+                >
+                  Cancel
+                </button>
+              </div>
             </section>
           </div>
         )}
