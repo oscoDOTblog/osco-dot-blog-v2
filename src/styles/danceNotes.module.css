@@ -12,6 +12,19 @@
   text-align: center;
 }
 
+.pageHeaderRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.pageHeaderRow > div {
+  flex: 1 1 16rem;
+}
+
 .adminShell .toolbar {
   justify-content: center;
 }

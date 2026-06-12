@@ -1,10 +1,12 @@
 "use client";
 
-import { Plus, Save, Search, Trash2, X } from 'lucide-react';
+import { LogOut, Plus, Save, Search, Trash2, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import Layout from '@/components/layout';
 import styles from '@/styles/danceNotes.module.css';
 import utilStyles from '@/styles/utils.module.css';
+
+const ARGO_ADMIN_STORAGE_KEY = 'argoAdminPassword';
 
 const emptyNote = {
   title: '',
@@ -41,9 +43,13 @@ export default function ArgoAdmin() {
 
   /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
-    const savedPassword = window.sessionStorage.getItem('danceNotesPassword');
+    const savedPassword =
+      window.localStorage.getItem(ARGO_ADMIN_STORAGE_KEY) ||
+      window.sessionStorage.getItem('danceNotesPassword');
 
     if (savedPassword) {
+      window.localStorage.setItem(ARGO_ADMIN_STORAGE_KEY, savedPassword);
+      window.sessionStorage.removeItem('danceNotesPassword');
       setPassword(savedPassword);
       setIsUnlocked(true);
     }
@@ -103,8 +109,24 @@ export default function ArgoAdmin() {
 
   function unlock(event) {
     event.preventDefault();
-    window.sessionStorage.setItem('danceNotesPassword', password);
+    window.localStorage.setItem(ARGO_ADMIN_STORAGE_KEY, password);
+    window.sessionStorage.removeItem('danceNotesPassword');
     setIsUnlocked(true);
+  }
+
+  function logout() {
+    window.localStorage.removeItem(ARGO_ADMIN_STORAGE_KEY);
+    window.sessionStorage.removeItem('danceNotesPassword');
+    setPassword('');
+    setIsUnlocked(false);
+    setNotes([]);
+    setSelectedId(null);
+    setForm(emptyNote);
+    setIsEditorOpen(false);
+    setIsDeleteConfirmOpen(false);
+    setQuery('');
+    setMessage('');
+    setError('');
   }
 
   function startNewNote() {
@@ -239,8 +261,15 @@ export default function ArgoAdmin() {
     <Layout wide>
       <div className={styles.adminShell}>
         <section className={styles.pageHeader}>
-          <p className={styles.kicker}>Argo</p>
-          <h1 className={utilStyles.headingXl}>Dance Notes Admin</h1>
+          <div className={styles.pageHeaderRow}>
+            <div>
+              <p className={styles.kicker}>Argo</p>
+              <h1 className={utilStyles.headingXl}>Dance Notes Admin</h1>
+            </div>
+            <button className={styles.secondaryButton} onClick={logout} type="button">
+              <LogOut aria-hidden="true" size={16} /> Log out
+            </button>
+          </div>
         </section>
 
         <div className={styles.toolbar}>
