@@ -8,6 +8,12 @@ import questionData from "@/data/better-questions.json";
 
 const pageTitle = "Better Questions";
 
+const decks = {
+  generic: { label: "General", questions: questionData.generic },
+  deep: { label: "Deep conversation", questions: questionData.deep },
+  dancer: { label: "Dancer", questions: questionData.dancer },
+};
+
 function randomIndexExcluding(length, exclude) {
   if (length <= 1) return 0;
   let next = exclude;
@@ -18,21 +24,18 @@ function randomIndexExcluding(length, exclude) {
 }
 
 export default function BetterQuestionsPage() {
-  const generic = questionData.generic;
-  const dancer = questionData.dancer;
-
   const [deck, setDeck] = useState("generic");
   const [cardIndex, setCardIndex] = useState(() =>
-    Math.floor(Math.random() * generic.length),
+    Math.floor(Math.random() * decks.generic.questions.length),
   );
   const [showCommon, setShowCommon] = useState(false);
   const [tableOpen, setTableOpen] = useState(false);
 
-  const pairs = deck === "dancer" ? dancer : generic;
+  const pairs = decks[deck].questions;
   const pair = pairs[cardIndex] ?? pairs[0];
 
   const deckLabel = useMemo(
-    () => (deck === "dancer" ? "Dancer questions" : "General questions"),
+    () => `${decks[deck].label} questions`,
     [deck],
   );
 
@@ -43,12 +46,12 @@ export default function BetterQuestionsPage() {
 
   const switchDeck = useCallback(
     (nextDeck) => {
-      const list = nextDeck === "dancer" ? dancer : generic;
+      const list = decks[nextDeck].questions;
       setDeck(nextDeck);
       setCardIndex(Math.floor(Math.random() * list.length));
       setShowCommon(false);
     },
-    [dancer, generic],
+    [],
   );
 
   const toggleCard = useCallback(() => {
@@ -91,7 +94,9 @@ export default function BetterQuestionsPage() {
                 className={`${styles.cardFlipInner} ${showCommon ? styles.cardFlipInnerFlipped : ""}`}
               >
                 <div className={styles.face}>
-                  <span className={styles.cardLabel}>Better question</span>
+                  <span className={styles.cardLabel}>
+                    Better question{pair.category ? ` · ${pair.category}` : ""}
+                  </span>
                   <p className={styles.cardText}>{pair.better}</p>
                   <p className={styles.hint}>Tap to reveal the common question</p>
                 </div>
@@ -105,22 +110,17 @@ export default function BetterQuestionsPage() {
           </div>
 
           <div className={styles.deckToggle} role="group" aria-label="Question deck">
-            <button
-              type="button"
-              className={`${styles.deckBtn} ${deck === "generic" ? styles.deckBtnActive : ""}`}
-              onClick={() => switchDeck("generic")}
-              aria-pressed={deck === "generic"}
-            >
-              General
-            </button>
-            <button
-              type="button"
-              className={`${styles.deckBtn} ${deck === "dancer" ? styles.deckBtnActive : ""}`}
-              onClick={() => switchDeck("dancer")}
-              aria-pressed={deck === "dancer"}
-            >
-              Dancer
-            </button>
+            {Object.entries(decks).map(([deckKey, deckInfo]) => (
+              <button
+                key={deckKey}
+                type="button"
+                className={`${styles.deckBtn} ${deck === deckKey ? styles.deckBtnActive : ""}`}
+                onClick={() => switchDeck(deckKey)}
+                aria-pressed={deck === deckKey}
+              >
+                {deckInfo.label}
+              </button>
+            ))}
           </div>
 
           <div className={styles.actions}>
@@ -147,6 +147,7 @@ export default function BetterQuestionsPage() {
                   </caption>
                   <thead>
                     <tr>
+                      {deck === "deep" && <th scope="col">Category</th>}
                       <th scope="col">Common</th>
                       <th scope="col">Better</th>
                     </tr>
@@ -154,6 +155,7 @@ export default function BetterQuestionsPage() {
                   <tbody>
                     {pairs.map((row, i) => (
                       <tr key={`${deck}-${i}`}>
+                        {deck === "deep" && <td>{row.category}</td>}
                         <td>{row.common}</td>
                         <td>{row.better}</td>
                       </tr>

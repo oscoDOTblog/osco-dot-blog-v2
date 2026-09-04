@@ -101,6 +101,238 @@
       "better": "What was the most unexpectedly good moment you had this week?"
     }
   ],
+  "deep": [
+    {
+      "category": "Gentle openers",
+      "common": "Do you prefer waffles or pancakes?",
+      "better": "Waffles or pancakes? Defend your answer."
+    },
+    {
+      "category": "Gentle openers",
+      "common": "What's made you happy lately?",
+      "better": "What's the last thing that brought you full-body joy?"
+    },
+    {
+      "category": "Gentle openers",
+      "common": "What are you interested in?",
+      "better": "What are you weirdly into right now?"
+    },
+    {
+      "category": "Gentle openers",
+      "common": "How was your week?",
+      "better": "What's a small thing that made you happy this week?"
+    },
+    {
+      "category": "Gentle openers",
+      "common": "What's your daily routine?",
+      "better": "What's a tiny daily routine you'd protect with your life?"
+    },
+    {
+      "category": "Gentle openers",
+      "common": "What did you want to be when you grew up?",
+      "better": "What did you want to be when you were 10?"
+    },
+    {
+      "category": "Gentle openers",
+      "common": "What's your favorite song?",
+      "better": "What's a song you physically cannot skip?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "What do you do?",
+      "better": "Forget what you do. What are you really into lately?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "Have your opinions changed lately?",
+      "better": "What's something you've changed your mind about recently?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "How have you changed since you were younger?",
+      "better": "What's a belief you held at 20 that you've completely abandoned?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "What would your perfect day look like?",
+      "better": "What does a perfect ordinary day actually look like for you?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "How would people describe you?",
+      "better": "What's something people usually get wrong about you?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "What are you good at?",
+      "better": "What are you quietly better at than you let on?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "Who are you closest to?",
+      "better": "Who in your life knows you best, and how did that happen?"
+    },
+    {
+      "category": "Getting to know someone",
+      "common": "What have you been reading about lately?",
+      "better": "What's a rabbit hole you've happily fallen down lately?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "Do you practice self-love?",
+      "better": "What does self-love actually look like in your life right now... not in theory, in practice?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "What makes you anxious?",
+      "better": "What still gives you anxiety, even after you've grown past so much?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "Who do you want to become?",
+      "better": "What version of yourself are you becoming?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "Would you ever start over somewhere new?",
+      "better": "How do you know when it's time to uproot your life and start over?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "What would you do if you were rich?",
+      "better": "What would you do if money wasn't a factor?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "When were you happiest?",
+      "better": "When did you last feel most like yourself?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "What makes you feel good about yourself?",
+      "better": "Where does your sense of self-worth come from?"
+    },
+    {
+      "category": "Going a layer deeper",
+      "common": "What are you learning right now?",
+      "better": "What lesson is life teaching you right now?"
+    },
+    {
+      "category": "Turning points",
+      "common": "What made you who you are?",
+      "better": "What are the 3 things that most shaped who you are?"
+    },
+    {
+      "category": "Turning points",
+      "common": "How was your childhood?",
+      "better": "How has your past shaped who you are today?"
+    },
+    {
+      "category": "Turning points",
+      "common": "What's an important decision you've made?",
+      "better": "What's a decision that quietly changed the whole direction of your life?"
+    },
+    {
+      "category": "Turning points",
+      "common": "Do you believe in fate?",
+      "better": "Is your life story already written, or do you get to decide how it plays out?"
+    },
+    {
+      "category": "Turning points",
+      "common": "What's something difficult you've overcome?",
+      "better": "What's something you survived that you don't give yourself enough credit for?"
+    },
+    {
+      "category": "Turning points",
+      "common": "Who had the biggest impact on you?",
+      "better": "Who's someone who changed you, and did they ever know it?"
+    },
+    {
+      "category": "Turning points",
+      "common": "What was the best time in your life?",
+      "better": "What's a chapter of your life you'd happily re-read, and one you'd skip?"
+    },
+    {
+      "category": "Turning points",
+      "common": "What have you learned from your mistakes?",
+      "better": "What's something you had to unlearn?"
+    },
+    {
+      "category": "The big ones",
+      "common": "Is there anything on your mind?",
+      "better": "What's something you haven't said out loud that you want to?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What are you proud of?",
+      "better": "What's something you're quietly proud of that no one knows about?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What should we leave for the future?",
+      "better": "What do you owe future generations?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What's one of your fears?",
+      "better": "What's a fear you've slowly made peace with?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What are you hoping for?",
+      "better": "What are you still hoping for that you've never told anyone?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What charity would you support?",
+      "better": "If you had a ridiculous amount of money to give away, what cause would you throw it all at?"
+    },
+    {
+      "category": "The big ones",
+      "common": "What's the best question you've been asked?",
+      "better": "What's the most enlightening question anyone's ever asked you?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "Is there anything you haven't told me?",
+      "better": "What's something you've never actually told me?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "Do you think I've changed?",
+      "better": "How have I changed since we met?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "How can I help?",
+      "better": "What do you need more of right now?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "What's new with you?",
+      "better": "What are you excited about that we somehow never talk about?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "How is our relationship going?",
+      "better": "When have you felt closest to me, and when have you felt furthest?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "Do you have any old dreams?",
+      "better": "What's a dream you quietly set down that you'd like to pick back up?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "What should we talk about more?",
+      "better": "What do you wish I asked you about more often?"
+    },
+    {
+      "category": "For people you already know",
+      "common": "Where should we travel together?",
+      "better": "If we could go anywhere together (any place, any moment in history) where would we go?"
+    }
+  ],
   "dancer": [
     {
       "common": "How long have you been dancing?",
