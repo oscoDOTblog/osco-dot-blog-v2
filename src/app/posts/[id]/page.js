@@ -3,6 +3,7 @@ import Link from 'next/link';
 // Component Imports
 import Date from '@/components/date';
 import Layout from '@/components/layout';
+import PostFooter from '@/components/PostFooter';
 
 // Lib Imports
 import { EMBEDS } from '@/lib/embeds';
@@ -72,6 +73,8 @@ export default async function Post({ params }) {
           <span style={{ visibility: 'hidden' }}>next post →</span>
         )}
       </nav>
+
+      <PostFooter />
     </Layout>
   );
 }

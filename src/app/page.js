@@ -6,7 +6,6 @@ import Script from "next/script";
 import Date from "@/components/date";
 import Layout from "@/components/layout";
 import NewsletterButton from "@/components/NewsletterButton";
-import FooterSocial from "@/components/FooterSocial";
 
 // Library Imports
 import { COLLABORATIONS, SITE_NAME, SITE_TITLE } from "@/lib/config";

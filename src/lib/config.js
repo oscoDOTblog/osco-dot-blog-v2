@@ -14,13 +14,13 @@ const COLLABORATIONS = [
   {
     "name": "The Grand Challenge", 
     "desc": "Small light novel I was working on about about a mysterious VR app that's a bit too realistic...",
-    "img": "/banners/stories-banner.jpg",
+    "img": "/banners/banner-v1-blog.jpg",
     "link": "https://v1.osco.blog/blog/the-grand-challenge/"
   },
   {
     "name": "Osco's Stories",
     "desc": "Old blog with lots of short stories I wrote during that one global pandemic",
-    "img": "/banners/stories-banner.jpg",
+    "img": "/banners/banner-stories.png",
     "link": "https://stories.osco.blog/blog/archive/"
   },
   // {
@@ -98,9 +98,9 @@ const SOCIALS = [
   // },
   {   
     "name": "Instagram", 
-    "username": "oscoDOTblog", 
+    "username": "@osco.blog", 
     "desc": "Pretending to have an incredible life",
-    "link": "https://www.instagram.com/oscodotblog/"
+    "link": "https://www.instagram.com/osco.blog/"
   },
   {   
     "name": "LunkedIn", 
@@ -120,15 +120,15 @@ const SOCIALS = [
   // },
   {   
     "name": "TikTok", 
-    "username": "@oscoDOTblog", 
+    "username": "@osco.blog", 
     "desc": "Brainrot",
-    "link": "https://www.tiktok.com/@oscodotblog"
+    "link": "https://www.tiktok.com/@osco.blog"
   },
   {   
     "name": "Threads", 
-    "username": "@oscoDOTblog", 
+    "username": "@osco.blog", 
     "desc": "Close-to-unfiltered thoughts",
-    "link": "https://www.threads.net/@oscoDOTblog"
+    "link": "https://www.threads.net/@osco.blog"
   },
   {   
     "name": "Twitter", 
