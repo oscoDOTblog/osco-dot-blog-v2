@@ -40,7 +40,7 @@ done
 
 # Hashed build assets are immutable; HTML is checked on every load.
 aws s3 sync out/_next/static "s3://$bucket/_next/static/" --cache-control 'public,max-age=31536000,immutable' --delete
-aws s3 sync out "s3://$bucket/" --exclude '_next/static/*' --exclude '*.html' --cache-control 'public,max-age=300'
+aws s3 sync out "s3://$bucket/" --exclude '_next/static/*' --exclude '*.html' --exclude '.DS_Store' --exclude 'images/.DS_Store' --cache-control 'public,max-age=300'
 aws s3 cp out "s3://$bucket/" --recursive --exclude '*' --include '*.html' --content-type 'text/html; charset=utf-8' --cache-control 'no-cache'
 
 # Verify through the distribution even before the custom domain's DNS propagates.
@@ -57,8 +57,10 @@ expect_status() {
 }
 expect_status 200 'home page' "https://$primary_domain/"
 expect_status 200 'build assets' "https://$primary_domain$(grep -o '/_next/static/chunks/[^"]*\.js' out/index.html | head -1)"
-expect_status 200 'a blog post' "https://$primary_domain/posts/"
+latest_post=$(ls -1 out/posts | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | tail -1)
+expect_status 200 'a blog post' "https://$primary_domain/posts/$latest_post/"
 expect_status 200 'donate page' "https://$primary_domain/donate/"
 expect_status 200 'projects page' "https://$primary_domain/projects/"
-expect_status '40[34]' 'missing asset' "https://$primary_domain/no-such-asset.js"
+expect_status 404 'missing page' "https://$primary_domain/no-such-page/"
+expect_status 404 'missing asset' "https://$primary_domain/no-such-asset.js"
 echo "osco-blog live: https://$primary_domain (distribution: https://$distribution)"

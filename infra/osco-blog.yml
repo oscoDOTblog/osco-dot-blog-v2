@@ -98,6 +98,16 @@ Resources:
           FunctionAssociations:
             - EventType: viewer-request
               FunctionARN: !GetAtt StaticRoutes.FunctionARN
+        CustomErrorResponses:
+          # S3 answers 403 for missing keys; both map to the exported 404 page.
+          - ErrorCode: 403
+            ResponseCode: 404
+            ResponsePagePath: /404.html
+            ErrorCachingMinTTL: 60
+          - ErrorCode: 404
+            ResponseCode: 404
+            ResponsePagePath: /404.html
+            ErrorCachingMinTTL: 60
 
 Outputs:
   SiteBucketName:
