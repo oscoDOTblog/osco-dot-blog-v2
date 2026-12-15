@@ -3,6 +3,8 @@ set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
+export AWS_REGION=${AWS_REGION:-us-east-2}
+
 stack=${OSCO_BLOG_STACK:-osco-blog}
 domains=${OSCO_BLOG_DOMAINS:-osco.blog,www.osco.blog}
 certificate=${OSCO_BLOG_CERTIFICATE_ARN:-}
