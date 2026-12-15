@@ -19,6 +19,19 @@ nvm alias default v20.5.1
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## Static export and AWS deployment
+
+`next.config.js` exports a fully static site (`out/`). The dance-notes API, its admin page, and the donate contact form were removed — dance notes and their admin live in git history if they come back.
+
+Deploy to AWS with one command (S3 bucket + CloudFront with custom domains):
+
+```sh
+export OSCO_BLOG_CERTIFICATE_ARN=arn:aws:acm:us-east-1:...:certificate/...   # ACM cert covering osco.blog
+bash scripts/deploy-aws.sh
+```
+
+The script builds the site, deploys the `osco-blog` CloudFormation stack from `infra/osco-blog.yml`, syncs `out/` to S3 (immutable hashed assets, no-cache HTML), and runs smoke checks. DNS lives in Cloudflare: the apex `osco.blog` and `www.osco.blog` are CNAMEs to the distribution.
+
 ## Getting Started
 
 First, run the development server:
@@ -32,17 +45,6 @@ pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-### Dance notes
-
-Set these environment variables to enable the dance notes admin and rendering pages:
-
-```bash
-MONGODB_URI="mongodb+srv://..."
-MONGODB_DB="Osco"
-MONGODB_COLLECTION_DANCENOTES="DanceNotes"
-ARGO_PASSWORD="choose-a-password"
-```
 
 Admin CRUD lives at `/argo`. Public notes live at `/notes` and `/notes/dance`.
 Dance note bodies can be written in Markdown and are rendered as HTML on `/notes/dance`.

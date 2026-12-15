@@ -5,7 +5,6 @@ import Script from "next/script";
 // Component Imports
 import Date from "@/components/date";
 import Layout from "@/components/layout";
-import NewsletterButton from "@/components/NewsletterButton";
 
 // Library Imports
 import { COLLABORATIONS, SITE_NAME, SITE_TITLE } from "@/lib/config";
@@ -60,7 +59,10 @@ export default function Home() {
               <Link href="/better-questions">Better Questions</Link> — break the ice with potential homies using fun conversation prompts.
             </p>
             <p>
-              <Link href="/notes">Notes</Link> — collected notes and references, starting with dance.
+              <Link href="/projects">Random Things</Link> — a grab-bag of side projects, experiments, and other stuff I made.
+            </p>
+            <p>
+              <a href="https://mix.osco.blog" target="_blank" rel="noopener noreferrer">DTP Mix</a> — my DJ mixes and singles, streamed with live waveforms.
             </p>
           </section>
         </section>
