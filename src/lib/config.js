@@ -34,6 +34,12 @@ const COLLABORATIONS = [
     "img": "/banners/sao-menu.png",
     "link": "https://sao.atos.to/"
   },
+  {
+    "name": "DTP Mix",
+    "desc": "My DJ mixes and singles, with reflected SoundCloud-style waveforms",
+    "img": "/banners/dtp-mix-banner.svg",
+    "link": "https://mix.osco.blog"
+  },
   // {
   //   "name": "Unspoken by Team Signcraft",
   //   "desc": "Learn American Sign Language (ASL) in mixed reality",
@@ -60,26 +66,6 @@ const RATH = [
     "link": "http://rath.local:8546/"
   },
 
-]
-
-const MAIN_PROJECT = {
-  "name": "Sway XR",
-  "desc": "An app to teach you any dance at your own pace with mixed reality and AI",
-  "img": "/images/sway.jpg",
-  "link": "https://sway.quest"
-}
-
-const NOTES = [
-  {
-    "name": "Sitted",
-    "desc": "Nices places to sit (and do remote work at)!",
-    "link": "/sitted"
-  },
-  {
-    "name": "Sway",
-    "desc": "Dance studios and crew workshops I've been to",
-    "link": "/sway"
-  },
 ]
 
 const SITE_NAME = "Heyo, I'm Osco!"
@@ -143,15 +129,10 @@ const SOCIALS = [
     "link": "https://www.youtube.com/@oscoDOTblog"
   },
 ]
-const TGC_LINK = "https://tgc.atos.to"
-
 export {
   COLLABORATIONS,
   RATH,
-  MAIN_PROJECT,
-  NOTES,
   SITE_NAME,
   SITE_TITLE,
-  SOCIALS,
-  TGC_LINK
+  SOCIALS
 }

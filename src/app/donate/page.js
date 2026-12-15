@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import donateItemsData from '@/data/donate-items.json';
 import Layout from '@/components/layout';
@@ -12,84 +12,19 @@ const getItemLabel = (item, index) => `#${index + 1} ${item.name}`;
 const donateItems = Array.isArray(donateItemsData) ? donateItemsData : [];
 
 export default function Donate() {
-  const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    desiredItems: '',
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [error, setError] = useState('');
   const [expandedItemIndex, setExpandedItemIndex] = useState(null);
-  const [selectedIndices, setSelectedIndices] = useState(new Set());
   const [loadedImageIndices, setLoadedImageIndices] = useState(new Set());
 
   const expandedItem = expandedItemIndex != null ? donateItems[expandedItemIndex] : null;
-  const selectedItemNames = useMemo(() => {
-    return Array.from(selectedIndices)
-      .sort((a, b) => a - b)
-      .map((i) => getItemLabel(donateItems[i], i))
-      .join(', ');
-  }, [selectedIndices]);
-  const desiredItems = selectedItemNames || formData.desiredItems;
 
   const markImageLoaded = (index) => {
     setLoadedImageIndices((prev) => new Set(prev).add(index));
-  };
-
-  const toggleItemSelection = (index) => {
-    setSelectedIndices((prev) => {
-      const next = new Set(prev);
-      if (next.has(index)) {
-        next.delete(index);
-      } else {
-        next.add(index);
-      }
-      return next;
-    });
   };
 
   const closeLightbox = () => setExpandedItemIndex(null);
 
   const handleBackdropClick = (e) => {
     if (e.target === e.currentTarget) closeLightbox();
-  };
-
-  const handleInputChange = (e) => {
-    const { name, value } = e.target;
-    if (name === 'desiredItems') {
-      setSelectedIndices(new Set());
-    }
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    setError('');
-
-    try {
-      const response = await fetch('/api/donate-contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...formData, desiredItems }),
-      });
-
-      const data = await response.json();
-
-      if (response.ok) {
-        setIsSubmitted(true);
-        setFormData({ name: '', phone: '', desiredItems: '' });
-        setSelectedIndices(new Set());
-        setTimeout(() => setIsSubmitted(false), 5000);
-      } else {
-        setError(data.error || 'Something went wrong. Please try again.');
-      }
-    } catch (err) {
-      setError('Network error. Please check your connection and try again.');
-    } finally {
-      setIsSubmitting(false);
-    }
   };
 
   React.useEffect(() => {
@@ -108,7 +43,7 @@ export default function Donate() {
           <h2 className={utilStyles.headingLg}>{PAGE_TITLE}</h2>
           <p className={utilStyles.lightText}>
             Items available for donation.<br/><br/>
-            Use the form at the bottom to let me know your name, phone #, and which items you want.<br/><br/>
+            See something you want? Reach out on <a href="https://www.instagram.com/osco.blog/">Instagram</a> with the item number.<br/><br/>
             Will have to provide your own transportation and tools to (possibly disassemble and) pick up the items, but happy to help move things from the 2nd floor to your car.
           </p>
 
@@ -149,16 +84,6 @@ export default function Donate() {
                   )}
                   <h3>{getItemLabel(item, index)}</h3>
                   {item.notes && <p className={utilStyles.lightText}>{item.notes}</p>}
-                  <label className={donateStyles.itemSelect}>
-                    <input
-                      type="checkbox"
-                      checked={selectedIndices.has(index)}
-                      onChange={() => toggleItemSelection(index)}
-                      className={donateStyles.itemCheckbox}
-                      aria-label={`Select ${getItemLabel(item, index)}`}
-                      />
-                    <span className={donateStyles.itemSelectLabel}>I want this</span>
-                  </label>
                 </div>
               ))
             )}
@@ -202,75 +127,11 @@ export default function Donate() {
           )}
 
           <section className={donateStyles.formSection}>
-            <h3 className={donateStyles.formTitle}>Request items</h3>
+            <h3 className={donateStyles.formTitle}>Request an item</h3>
             <p className={donateStyles.formSubtitle}>
-              Enter your name, phone number, and which items you&apos;re interested in.
+              Message <a href="https://www.instagram.com/osco.blog/">@osco.blog</a> on Instagram with your name,
+              phone number, and the item number you want.
             </p>
-            <form className={donateStyles.form} onSubmit={handleSubmit}>
-              <div className={donateStyles.inputGroup}>
-                <label className={donateStyles.label} htmlFor="donate-name">
-                  Your name
-                </label>
-                <input
-                  id="donate-name"
-                  type="text"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleInputChange}
-                  className={donateStyles.input}
-                  required
-                />
-              </div>
-              <div className={donateStyles.inputGroup}>
-                <label className={donateStyles.label} htmlFor="donate-phone">
-                  Phone number
-                </label>
-                <input
-                  id="donate-phone"
-                  type="tel"
-                  name="phone"
-                  value={formData.phone}
-                  onChange={handleInputChange}
-                  className={donateStyles.input}
-                  required
-                />
-              </div>
-              <div className={donateStyles.inputGroup}>
-                <label className={donateStyles.label} htmlFor="donate-items">
-                  Desired items
-                </label>
-                <textarea
-                  id="donate-items"
-                  name="desiredItems"
-                  value={desiredItems}
-                  onChange={handleInputChange}
-                  className={donateStyles.textarea}
-                  placeholder="e.g. Desk, Office Chair"
-                  required
-                />
-              </div>
-              <button
-                type="submit"
-                className={donateStyles.submitButton}
-                disabled={isSubmitting}
-              >
-                {isSubmitting ? (
-                  <>
-                    <span className={donateStyles.spinner} />
-                    Sending…
-                  </>
-                ) : (
-                  'Send request'
-                )}
-              </button>
-            </form>
-
-            {error && <div className={donateStyles.errorMessage}>{error}</div>}
-            {isSubmitted && (
-              <div className={donateStyles.successMessage}>
-                Thanks! We&apos;ll get back to you soon.
-              </div>
-            )}
           </section>
         </section>
       </Layout>
